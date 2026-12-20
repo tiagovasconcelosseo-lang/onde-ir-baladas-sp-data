@@ -1,0 +1,4401 @@
+{
+ "app": "Onde Ir: Baladas SP",
+ "city": "São Paulo",
+ "generated_at": "2026-12-19T23:42:10+00:00",
+ "source": "OpenStreetMap via Overpass + casas famosas curadas",
+ "attribution": "© OpenStreetMap contributors (ODbL) — openstreetmap.org/copyright",
+ "note": "Lugares da fonte, sem nota inventada. Open bar/festa do dia so entra se a fonte confirmar.",
+ "count": 439,
+ "places": [
+  {
+   "id": "osm-way-619055805",
+   "name": "Terra Country Interlagos",
+   "cat": "Balada",
+   "hood": "Vila Rubi",
+   "address": "Rua Domingos Tarroso 38",
+   "hours": "Fr-Sa 22:00-05:00",
+   "lat": -23.72679,
+   "lon": -46.69796
+  },
+  {
+   "id": "osm-way-421497592",
+   "name": "Blue Space",
+   "cat": "Balada",
+   "hood": "Barra Funda",
+   "address": "Rua Brigadeiro Galvão 723",
+   "hours": "",
+   "lat": -23.52987,
+   "lon": -46.65832
+  },
+  {
+   "id": "osm-way-450165411",
+   "name": "Carioca Club",
+   "cat": "Balada",
+   "hood": "Pinheiros",
+   "address": "Rua Cardeal Arcoverde 2899",
+   "hours": "",
+   "lat": -23.56931,
+   "lon": -46.69476
+  },
+  {
+   "id": "osm-node-5082206769",
+   "name": "Casa de Francisca",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Quintino Bocaiuva 22",
+   "hours": "We-Th 12:00-15:00, 19:30-01:30; Fr 12:00-15:00, 20:00-02:00; Sa 12:30-15:30, 20:00-02:00; Tu 12:00-15:00",
+   "lat": -23.54883,
+   "lon": -46.63479
+  },
+  {
+   "id": "osm-way-251748671",
+   "name": "Liberal Club",
+   "cat": "Balada",
+   "hood": "Centro",
+   "address": "Avenida Lucas Nogueira Garcez 456",
+   "hours": "",
+   "lat": -23.69267,
+   "lon": -46.55453
+  },
+  {
+   "id": "osm-way-455767137",
+   "name": "Athenas Night Club",
+   "cat": "Balada",
+   "hood": "Centro",
+   "address": "Avenida Peri Ronchetti 110",
+   "hours": "",
+   "lat": -23.69984,
+   "lon": -46.55093
+  },
+  {
+   "id": "osm-way-1105373012",
+   "name": "Bahamas Club",
+   "cat": "Balada",
+   "hood": "Moema",
+   "address": "Rua dos Chanés 571",
+   "hours": "24/7",
+   "lat": -23.6154,
+   "lon": -46.66549
+  },
+  {
+   "id": "osm-way-291708989",
+   "name": "Espaço Medieval Café",
+   "cat": "Balada",
+   "hood": "Centro",
+   "address": "Rua Santa Filomena",
+   "hours": "18:00-05:00",
+   "lat": -23.69998,
+   "lon": -46.55147
+  },
+  {
+   "id": "osm-node-11617289795",
+   "name": "Madame Underground Club",
+   "cat": "Balada",
+   "hood": "Bela Vista",
+   "address": "Rua Conselheiro Ramalho 873",
+   "hours": "Fr-Su 22:00-03:00",
+   "lat": -23.55959,
+   "lon": -46.64407
+  },
+  {
+   "id": "osm-node-3708245214",
+   "name": "Venus Night Club",
+   "cat": "Balada",
+   "hood": "Centro",
+   "address": "Rua Caetano Zanella",
+   "hours": "Mo-Su 10:00-04:00",
+   "lat": -23.72027,
+   "lon": -46.55017
+  },
+  {
+   "id": "osm-node-6665733066",
+   "name": "A Porta Maldita",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Luís Murat 400",
+   "hours": "",
+   "lat": -23.55805,
+   "lon": -46.68684
+  },
+  {
+   "id": "osm-node-9264900748",
+   "name": "Academia Dançada Na Lua",
+   "cat": "Balada",
+   "hood": "Vila da Saúde",
+   "address": "Rua General Serra Martins 75",
+   "hours": "",
+   "lat": -23.61059,
+   "lon": -46.63727
+  },
+  {
+   "id": "osm-node-11980277852",
+   "name": "Club A",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Alameda dos Aicás 1642",
+   "hours": "",
+   "lat": -23.61572,
+   "lon": -46.6647
+  },
+  {
+   "id": "osm-node-10121749217",
+   "name": "Espaço Formigueiro - Alto de Pinheiros",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Sales Júnior 407",
+   "hours": "",
+   "lat": -23.5322,
+   "lon": -46.71698
+  },
+  {
+   "id": "osm-node-10689717839",
+   "name": "Jai Club",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Vergueiro 2676",
+   "hours": "",
+   "lat": -23.58512,
+   "lon": -46.6364
+  },
+  {
+   "id": "osm-node-5181265021",
+   "name": "Xerazade",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Avenida São Miguel Paulista 9167",
+   "hours": "24/7",
+   "lat": -23.49364,
+   "lon": -46.45048
+  },
+  {
+   "id": "osm-node-2777225306",
+   "name": "Bebo Sim",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Avenida Professor Alfonso Bovero 1107",
+   "hours": "Tu-Sa 20:00-03:00",
+   "lat": -23.53705,
+   "lon": -46.68527
+  },
+  {
+   "id": "osm-way-1231123982",
+   "name": "Blend Club",
+   "cat": "Balada",
+   "hood": "Centro",
+   "address": "Rua Avelino Lopes 379",
+   "hours": "",
+   "lat": -23.53342,
+   "lon": -46.78297
+  },
+  {
+   "id": "osm-way-623604936",
+   "name": "Boate Deliriu's",
+   "cat": "Balada",
+   "hood": "Vila Nova",
+   "address": "Rua João Tauler 16",
+   "hours": "",
+   "lat": -23.59141,
+   "lon": -46.53076
+  },
+  {
+   "id": "osm-node-5299660193",
+   "name": "Casa Well",
+   "cat": "Balada",
+   "hood": "Vila Alto de Santo André",
+   "address": "Rua Comodoro 235",
+   "hours": "",
+   "lat": -23.62858,
+   "lon": -46.52284
+  },
+  {
+   "id": "osm-way-1456283554",
+   "name": "Chekap Drink's",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Avenida Pires do Rio 4450",
+   "hours": "Mo-Su,PH 20:00-03:00",
+   "lat": -23.53205,
+   "lon": -46.45374
+  },
+  {
+   "id": "osm-node-6978645277",
+   "name": "Espaço PDD",
+   "cat": "Balada",
+   "hood": "Centro",
+   "address": "Rua Rio Branco",
+   "hours": "",
+   "lat": -23.70797,
+   "lon": -46.55377
+  },
+  {
+   "id": "osm-way-421497749",
+   "name": "Fabrique",
+   "cat": "Balada",
+   "hood": "Barra Funda",
+   "address": "Rua Barra Funda 1071",
+   "hours": "",
+   "lat": -23.52682,
+   "lon": -46.66014
+  },
+  {
+   "id": "osm-way-714644767",
+   "name": "Fantasy Nighit Club",
+   "cat": "Balada",
+   "hood": "Vila Maria",
+   "address": "Avenida Guilherme Cotching 544",
+   "hours": "",
+   "lat": -23.52367,
+   "lon": -46.5935
+  },
+  {
+   "id": "osm-way-1563600185",
+   "name": "Gold Bar",
+   "cat": "Balada",
+   "hood": "Vila Missionária",
+   "address": "Rua Giuseppe Boschi",
+   "hours": "",
+   "lat": -23.68489,
+   "lon": -46.64507
+  },
+  {
+   "id": "osm-way-714571722",
+   "name": "Miami Club Show",
+   "cat": "Balada",
+   "hood": "Vila Prudente",
+   "address": "Rua Ibitirama 896",
+   "hours": "",
+   "lat": -23.58932,
+   "lon": -46.58353
+  },
+  {
+   "id": "osm-way-521400751",
+   "name": "Millennium",
+   "cat": "Balada",
+   "hood": "Moema",
+   "address": "Alameda dos Arapanés 1440",
+   "hours": "",
+   "lat": -23.60894,
+   "lon": -46.6693
+  },
+  {
+   "id": "osm-node-6992876707",
+   "name": "Studio Aquarela",
+   "cat": "Balada",
+   "hood": "Vila Bastos",
+   "address": "Rua Adolfo Bastos 382",
+   "hours": "",
+   "lat": -23.65876,
+   "lon": -46.5383
+  },
+  {
+   "id": "osm-way-891328543",
+   "name": "The After Morumbi",
+   "cat": "Balada",
+   "hood": "Vila Suzana",
+   "address": "Rua Doutor Luiz Migliano 1215",
+   "hours": "",
+   "lat": -23.61472,
+   "lon": -46.74222
+  },
+  {
+   "id": "osm-way-381470336",
+   "name": "The Dream Club",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.55128,
+   "lon": -46.64935
+  },
+  {
+   "id": "osm-way-984777554",
+   "name": "Vila Vinttage",
+   "cat": "Balada",
+   "hood": "Jardim Três Marias",
+   "address": "Rua Acácio Ferreira 3600",
+   "hours": "",
+   "lat": -23.6148,
+   "lon": -46.78658
+  },
+  {
+   "id": "osm-node-5808186573",
+   "name": "Yatch Club",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Treze de Maio 703",
+   "hours": "We-Sa 23:30-06:00",
+   "lat": -23.5594,
+   "lon": -46.64622
+  },
+  {
+   "id": "osm-node-11874484669",
+   "name": "Azucar Club Latino",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "We-Sa 19:00-03:00, Su 19:00-12:00",
+   "lat": -23.5572,
+   "lon": -46.68896
+  },
+  {
+   "id": "osm-way-124962727",
+   "name": "Boogie",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Alvorada 515",
+   "hours": "",
+   "lat": -23.60326,
+   "lon": -46.67968
+  },
+  {
+   "id": "osm-node-1389167110",
+   "name": "Café de la Musique",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Avenida Juscelino Kubitschek 1400",
+   "hours": "",
+   "lat": -23.59022,
+   "lon": -46.68265
+  },
+  {
+   "id": "osm-node-3028978105",
+   "name": "Love Apple American Bar e Night Club",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Avenida Conceição",
+   "hours": "",
+   "lat": -23.67792,
+   "lon": -46.62762
+  },
+  {
+   "id": "osm-node-5175262398",
+   "name": "Vida Nova",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Canápolis 347A",
+   "hours": "",
+   "lat": -23.49239,
+   "lon": -46.57911
+  },
+  {
+   "id": "osm-node-8449712172",
+   "name": "As Bellas Club",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Avenida Jaguaré 585",
+   "hours": "",
+   "lat": -23.55479,
+   "lon": -46.74371
+  },
+  {
+   "id": "osm-node-10127141617",
+   "name": "Bar Do Netão",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Augusta 584",
+   "hours": "",
+   "lat": -23.55165,
+   "lon": -46.65161
+  },
+  {
+   "id": "osm-node-2390828972",
+   "name": "Blitz Haus",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Augusta 657",
+   "hours": "",
+   "lat": -23.55198,
+   "lon": -46.65213
+  },
+  {
+   "id": "osm-node-9690988517",
+   "name": "Canto da Ema",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Avenida Brigadeiro Faria Lima 364",
+   "hours": "",
+   "lat": -23.56192,
+   "lon": -46.69485
+  },
+  {
+   "id": "osm-node-4332267792",
+   "name": "Capslock",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Rio Bonito 1207",
+   "hours": "",
+   "lat": -23.52889,
+   "lon": -46.61464
+  },
+  {
+   "id": "osm-node-2390828973",
+   "name": "Caribe",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Dona Antônia de Queirós 108",
+   "hours": "",
+   "lat": -23.55223,
+   "lon": -46.65241
+  },
+  {
+   "id": "osm-way-1487218381",
+   "name": "Casa Amarela",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Avenida Imirim 2287",
+   "hours": "",
+   "lat": -23.48708,
+   "lon": -46.65288
+  },
+  {
+   "id": "osm-node-6357370285",
+   "name": "Casa Barbosa",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Rui Barbosa 559",
+   "hours": "",
+   "lat": -23.56051,
+   "lon": -46.64506
+  },
+  {
+   "id": "osm-node-11990239661",
+   "name": "Casarão",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua General Glicério",
+   "hours": "",
+   "lat": -23.65768,
+   "lon": -46.52299
+  },
+  {
+   "id": "osm-node-8432116278",
+   "name": "Cristina Moreno",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Avenida Nossa Senhora de Assunção 1095",
+   "hours": "",
+   "lat": -23.5676,
+   "lon": -46.747
+  },
+  {
+   "id": "osm-node-10035514917",
+   "name": "Espaco Muss",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Bento Freitas 66",
+   "hours": "",
+   "lat": -23.54244,
+   "lon": -46.64559
+  },
+  {
+   "id": "osm-way-620489845",
+   "name": "Guarapirão Dance",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Avenida Guarapiranga",
+   "hours": "",
+   "lat": -23.6727,
+   "lon": -46.73414
+  },
+  {
+   "id": "osm-node-2744227661",
+   "name": "Lab Club",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Augusta 523",
+   "hours": "",
+   "lat": -23.55163,
+   "lon": -46.65104
+  },
+  {
+   "id": "osm-node-2744231997",
+   "name": "Mono Club",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Augusta 480",
+   "hours": "",
+   "lat": -23.55133,
+   "lon": -46.65066
+  },
+  {
+   "id": "osm-way-1171316461",
+   "name": "Mundo Pensante",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Treze de Maio 830",
+   "hours": "",
+   "lat": -23.56056,
+   "lon": -46.64636
+  },
+  {
+   "id": "osm-node-2390828970",
+   "name": "Night House",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Augusta 723",
+   "hours": "",
+   "lat": -23.55222,
+   "lon": -46.65284
+  },
+  {
+   "id": "osm-node-6357355394",
+   "name": "Nossa Casa",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Mourato Coelho 1032",
+   "hours": "",
+   "lat": -23.55881,
+   "lon": -46.69078
+  },
+  {
+   "id": "osm-node-13424599102",
+   "name": "Raça",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "4030",
+   "hours": "",
+   "lat": -23.48322,
+   "lon": -46.60219
+  },
+  {
+   "id": "osm-way-420064499",
+   "name": "Solum",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua da Consolação 1737",
+   "hours": "",
+   "lat": -23.55192,
+   "lon": -46.65709
+  },
+  {
+   "id": "osm-way-1169760652",
+   "name": "The more club",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Carla 17",
+   "hours": "",
+   "lat": -23.58225,
+   "lon": -46.67921
+  },
+  {
+   "id": "osm-way-405574062",
+   "name": "Tropical Butantã",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Avenida Valdemar Ferreira 93",
+   "hours": "",
+   "lat": -23.57155,
+   "lon": -46.70547
+  },
+  {
+   "id": "osm-node-6356647185",
+   "name": "Vila Vinttage",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Acácio Ferreira 3600",
+   "hours": "",
+   "lat": -23.61481,
+   "lon": -46.78645
+  },
+  {
+   "id": "osm-way-1428411097",
+   "name": "Vip Station",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Gibraltar 346",
+   "hours": "",
+   "lat": -23.64819,
+   "lon": -46.71611
+  },
+  {
+   "id": "osm-node-11980229489",
+   "name": "57 House Club",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.6135,
+   "lon": -46.66224
+  },
+  {
+   "id": "osm-node-8117016989",
+   "name": "Allegresse",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.63079,
+   "lon": -46.72942
+  },
+  {
+   "id": "osm-node-12091185246",
+   "name": "Aloka",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.55509,
+   "lon": -46.65584
+  },
+  {
+   "id": "osm-node-12228168923",
+   "name": "Andrômeda",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.55248,
+   "lon": -46.65331
+  },
+  {
+   "id": "osm-node-2981644654",
+   "name": "Audio Club SP",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.52835,
+   "lon": -46.66963
+  },
+  {
+   "id": "osm-node-13517112702",
+   "name": "Boteco Pratododia",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.53308,
+   "lon": -46.65274
+  },
+  {
+   "id": "osm-node-11980252471",
+   "name": "Brooklin Club",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.61383,
+   "lon": -46.67891
+  },
+  {
+   "id": "osm-node-9160604317",
+   "name": "Cabaret da c",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.53943,
+   "lon": -46.65135
+  },
+  {
+   "id": "osm-node-185641290",
+   "name": "Cabral",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.54608,
+   "lon": -46.58014
+  },
+  {
+   "id": "osm-way-123814330",
+   "name": "Capital",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.62786,
+   "lon": -46.663
+  },
+  {
+   "id": "osm-node-4983932222",
+   "name": "Centro de Referência da Dança",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.54598,
+   "lon": -46.63853
+  },
+  {
+   "id": "osm-node-10742616492",
+   "name": "Clube Latino",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.55525,
+   "lon": -46.66269
+  },
+  {
+   "id": "osm-node-14104363195",
+   "name": "Code Club",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.59117,
+   "lon": -46.73068
+  },
+  {
+   "id": "osm-node-6459464500",
+   "name": "Espaco das Artes",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.66422,
+   "lon": -46.54012
+  },
+  {
+   "id": "osm-node-11934454424",
+   "name": "Espaço Magic",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.65984,
+   "lon": -46.43123
+  },
+  {
+   "id": "osm-node-13516739401",
+   "name": "Funilaria",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.56052,
+   "lon": -46.64531
+  },
+  {
+   "id": "osm-way-1161124844",
+   "name": "G.R.C.E.S Mocidade Alegre",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.50623,
+   "lon": -46.69048
+  },
+  {
+   "id": "osm-way-449874121",
+   "name": "Manifesto Bar",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.58592,
+   "lon": -46.68114
+  },
+  {
+   "id": "osm-node-5512350626",
+   "name": "Místicas",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.66822,
+   "lon": -46.73204
+  },
+  {
+   "id": "osm-node-9671246792",
+   "name": "Nina Ballerina",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.67233,
+   "lon": -46.69711
+  },
+  {
+   "id": "osm-node-5613584091",
+   "name": "Pallace Bena",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.64617,
+   "lon": -46.5257
+  },
+  {
+   "id": "osm-node-6467084187",
+   "name": "Panthers Club",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.63125,
+   "lon": -46.54644
+  },
+  {
+   "id": "osm-node-11795927057",
+   "name": "Seu justino",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.55707,
+   "lon": -46.68679
+  },
+  {
+   "id": "osm-node-11980252928",
+   "name": "Spicy Club",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.61139,
+   "lon": -46.66817
+  },
+  {
+   "id": "osm-node-3875026783",
+   "name": "Splash Bar",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.52259,
+   "lon": -46.51906
+  },
+  {
+   "id": "osm-node-5609727983",
+   "name": "Studio Aquarela",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.66041,
+   "lon": -46.53681
+  },
+  {
+   "id": "osm-node-6465658387",
+   "name": "Studio Raoni Bonança",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.65443,
+   "lon": -46.53639
+  },
+  {
+   "id": "osm-node-13359181403",
+   "name": "Tarot",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.55926,
+   "lon": -46.68795
+  },
+  {
+   "id": "osm-node-12091174475",
+   "name": "Terraço",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.55499,
+   "lon": -46.65577
+  },
+  {
+   "id": "osm-node-12312510555",
+   "name": "The History",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.59872,
+   "lon": -46.68135
+  },
+  {
+   "id": "osm-node-4431267297",
+   "name": "Trackers",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.54314,
+   "lon": -46.63928
+  },
+  {
+   "id": "osm-node-4206870956",
+   "name": "Urban Stage",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.51601,
+   "lon": -46.62682
+  },
+  {
+   "id": "osm-node-4936395921",
+   "name": "Vermont",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.54236,
+   "lon": -46.64294
+  },
+  {
+   "id": "osm-node-5075597941",
+   "name": "Vila Country",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.52782,
+   "lon": -46.6705
+  },
+  {
+   "id": "r11",
+   "name": "Beco 203",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Rua Augusta 609",
+   "hours": "",
+   "lat": -23.55186,
+   "lon": -46.65176
+  },
+  {
+   "id": "r7",
+   "name": "Cine Joia",
+   "cat": "Balada",
+   "hood": "São Paulo",
+   "address": "Praça Carlos Gomes 82",
+   "hours": "",
+   "lat": -23.55336,
+   "lon": -46.63592
+  },
+  {
+   "id": "r5",
+   "name": "Club Jerome",
+   "cat": "Balada",
+   "hood": "Consolação",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "r0",
+   "name": "D-Edge",
+   "cat": "Balada",
+   "hood": "Barra Funda",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "r6",
+   "name": "Lions Nightclub",
+   "cat": "Balada",
+   "hood": "Consolação",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "r15",
+   "name": "Madame",
+   "cat": "Balada",
+   "hood": "Bela Vista",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "r4",
+   "name": "The Week",
+   "cat": "Balada",
+   "hood": "Lapa",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "r3",
+   "name": "Villa Country",
+   "cat": "Balada",
+   "hood": "Água Branca",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "osm-way-476680816",
+   "name": "Espaço Win",
+   "cat": "Show",
+   "hood": "Campestre",
+   "address": "Avenida Dom Pedro II 2055",
+   "hours": "",
+   "lat": -23.63901,
+   "lon": -46.54234
+  },
+  {
+   "id": "osm-relation-1676406",
+   "name": "Vibra São Paulo",
+   "cat": "Show",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.64826,
+   "lon": -46.72389
+  },
+  {
+   "id": "r1",
+   "name": "Audio",
+   "cat": "Show",
+   "hood": "Barra Funda",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "r9",
+   "name": "Blue Note São Paulo",
+   "cat": "Show",
+   "hood": "Consolação",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "r8",
+   "name": "Bourbon Street",
+   "cat": "Show",
+   "hood": "Moema",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "r10",
+   "name": "Casa Natura Musical",
+   "cat": "Show",
+   "hood": "Pinheiros",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "r2",
+   "name": "Espaço Unimed",
+   "cat": "Show",
+   "hood": "Barra Funda",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "osm-node-12535377705",
+   "name": "Alvorada Cervejaria",
+   "cat": "Bar",
+   "hood": "Mirandópolis",
+   "address": "Rua Luis Góis 1504",
+   "hours": "Mo off; Tu-Th 17:00-23:30; Fr 17:00-00:00; Sa 15:00-00:00; Su 15:00-21:00",
+   "lat": -23.60385,
+   "lon": -46.64229
+  },
+  {
+   "id": "osm-node-6481658285",
+   "name": "Bar dos Arcos",
+   "cat": "Bar",
+   "hood": "República",
+   "address": "Praça Ramos de Azevedo",
+   "hours": "Tu-We 18:00-01:00; Th-Fr 18:00-02:00; Sa 18:00-03:00",
+   "lat": -23.54532,
+   "lon": -46.63844
+  },
+  {
+   "id": "osm-node-9969076355",
+   "name": "Bourbon Street Music Club",
+   "cat": "Bar",
+   "hood": "Indianópolis",
+   "address": "Rua dos Chanés 127",
+   "hours": "Tu-Su 19:30-02:00",
+   "lat": -23.61265,
+   "lon": -46.66895
+  },
+  {
+   "id": "osm-way-1125862168",
+   "name": "Cervejaria Dogma",
+   "cat": "Bar",
+   "hood": "Vila Buarque",
+   "address": "Rua Fortunato 236",
+   "hours": "Tu-Su 19:00-03:00",
+   "lat": -23.54089,
+   "lon": -46.65224
+  },
+  {
+   "id": "osm-node-3107981695",
+   "name": "Jazz Nos Fundos",
+   "cat": "Bar",
+   "hood": "pinheiros",
+   "address": "Rua João Moura 1076",
+   "hours": "Th-Sa 20:00-02:00",
+   "lat": -23.55725,
+   "lon": -46.68207
+  },
+  {
+   "id": "osm-node-7850807416",
+   "name": "Karaokê Box Kampai",
+   "cat": "Bar",
+   "hood": "Liberdade",
+   "address": "Avenida da Liberdade 638",
+   "hours": "Tu-Th 14:00-24:00; Fr-Sa 14:00-04:00; Su 14:00-22:00",
+   "lat": -23.55829,
+   "lon": -46.63722
+  },
+  {
+   "id": "osm-node-2980377664",
+   "name": "Liverpool Bar",
+   "cat": "Bar",
+   "hood": "Vila Dayse",
+   "address": "Avenida Kennedy 819",
+   "hours": "Mo-Su,PH 18:00-24:00",
+   "lat": -23.68241,
+   "lon": -46.55784
+  },
+  {
+   "id": "osm-way-1235840007",
+   "name": "Santo Rock Bar",
+   "cat": "Bar",
+   "hood": "Casa Branca",
+   "address": "Avenida Firestone 1340",
+   "hours": "Th-Su,PH 18:00-24:00",
+   "lat": -23.66491,
+   "lon": -46.5179
+  },
+  {
+   "id": "osm-node-10921377470",
+   "name": "Cervejaria Dogma (Beer Taste Lab)",
+   "cat": "Bar",
+   "hood": "Tambore",
+   "address": "Avenida Piracema 669",
+   "hours": "11:00-23:00",
+   "lat": -23.4995,
+   "lon": -46.83248
+  },
+  {
+   "id": "osm-node-12170851397",
+   "name": "Dentro Bar",
+   "cat": "Bar",
+   "hood": "República",
+   "address": "Largo do Arouche 77",
+   "hours": "Th-Mo",
+   "lat": -23.54162,
+   "lon": -46.64499
+  },
+  {
+   "id": "osm-node-4528907393",
+   "name": "EAP Empório Alto dos Pinheiros",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Vupabussu 305",
+   "hours": "Su-We 11:00-00:00; Th-Sa 11:00-01:00",
+   "lat": -23.56,
+   "lon": -46.6995
+  },
+  {
+   "id": "osm-node-12061033023",
+   "name": "Izakayada",
+   "cat": "Bar",
+   "hood": "Liberdade",
+   "address": "Praça Carlos Gomes 61A",
+   "hours": "We-Fr 18:00-23:00; Sa 14:00-23:00",
+   "lat": -23.55312,
+   "lon": -46.63554
+  },
+  {
+   "id": "osm-node-12899675165",
+   "name": "Plou",
+   "cat": "Bar",
+   "hood": "Sumarezinho",
+   "address": "Rua Original 141",
+   "hours": "Tu-Fr 15:00-00:00; Sa 14:00-00:00; Sa 15:00-20:00",
+   "lat": -23.55326,
+   "lon": -46.68812
+  },
+  {
+   "id": "osm-node-11617756368",
+   "name": "Prosa e Vinho",
+   "cat": "Bar",
+   "hood": "República",
+   "address": "Avenida São Luís 187, lj. 1",
+   "hours": "Mo-Sa 12:00-22:00",
+   "lat": -23.54645,
+   "lon": -46.64221
+  },
+  {
+   "id": "osm-node-4528920989",
+   "name": "Bar da Dona Onça",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Ipiranga 200",
+   "hours": "Mo-We 12:00-23:30; Th-Sa 12:00-00:30; Su 12:00-17:30",
+   "lat": -23.54656,
+   "lon": -46.64485
+  },
+  {
+   "id": "osm-way-1086679890",
+   "name": "Bar DujuZé",
+   "cat": "Bar",
+   "hood": "Perdizes",
+   "address": "Rua Itapicuru 887",
+   "hours": "",
+   "lat": -23.53304,
+   "lon": -46.67197
+  },
+  {
+   "id": "osm-way-450691341",
+   "name": "BarTainerSP",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Washington Luis 1752",
+   "hours": "We-Su",
+   "lat": -23.65365,
+   "lon": -46.68913
+  },
+  {
+   "id": "osm-node-11146601549",
+   "name": "Boteco Braz Cubas",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Braz Cubas 379",
+   "hours": "Tu-Fr 11:30-00:00; Sa,Su 11:00-00:00",
+   "lat": -23.57677,
+   "lon": -46.6308
+  },
+  {
+   "id": "osm-way-1518535855",
+   "name": "Dominatrix Augusta",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Fernando de Albuquerque 298",
+   "hours": "We-Th 19:00-01:00; Fr-Sa 21:00-04:00; PH closed",
+   "lat": -23.55294,
+   "lon": -46.65881
+  },
+  {
+   "id": "osm-node-6712980151",
+   "name": "Eu Tu Eles Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Gomes de Carvalho 1575",
+   "hours": "Tu 18:00-24:00,00:00-01:00; We-Th 17:30-24:00,00:00-01:00; Fr 17:00-24:00,00:00-01:00; Sa 13:00-24:00,00:00-01:00; Su 15:00-24:00,00:00-01:00",
+   "lat": -23.59596,
+   "lon": -46.68791
+  },
+  {
+   "id": "osm-node-6443914041",
+   "name": "Let's Beer",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Joaquim Távora 961",
+   "hours": "Tu, We 18:00-00:00; Th, Fr 17:00-01:00; Sa 13:00-01:00; Su 13:00-22:00",
+   "lat": -23.58649,
+   "lon": -46.64165
+  },
+  {
+   "id": "osm-way-1464963608",
+   "name": "Pitico",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Guaiçuí 61",
+   "hours": "Tu-Su 12:00-00:00",
+   "lat": -23.56626,
+   "lon": -46.6961
+  },
+  {
+   "id": "osm-node-6695152903",
+   "name": "Republic Pub",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Delfina 110",
+   "hours": "We 18:00-24:00; Th 18:00-01:00; Fr 18:00-02:30; Sa 18:00-03:00",
+   "lat": -23.55436,
+   "lon": -46.69376
+  },
+  {
+   "id": "osm-node-4834826123",
+   "name": "São Paulo Tap House",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Girassol 340",
+   "hours": "Tu-Th 18:00-00:00; Fr-Sa 12:00-01:00; Su 12:00-22:30",
+   "lat": -23.55571,
+   "lon": -46.68889
+  },
+  {
+   "id": "osm-node-12469626101",
+   "name": "Skye",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Brigadeiro Luís Antônio 4700",
+   "hours": "Mo-We 07:00-11:00, 12:00-15:30, 18:00-00:30; Th-Fr 18:00-00:30; Sa 13:00-15:30, 18:00-00:30; Su 07:00-11:00, 13:00-15:30, 18:00-23:30",
+   "lat": -23.58184,
+   "lon": -46.66711
+  },
+  {
+   "id": "osm-node-2558589778",
+   "name": "SubAstor",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Delfina 163",
+   "hours": "Tu-Th 19:30-02:00; Fr-Sa 19:30-03:00",
+   "lat": -23.55404,
+   "lon": -46.69427
+  },
+  {
+   "id": "osm-way-739074637",
+   "name": "Supra Bar Direito São Bernardo",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Java 299",
+   "hours": "Mo-Fr 09:00-23:00; Sa 14:00-24:00; Su 00:00-01:00; PH off",
+   "lat": -23.69009,
+   "lon": -46.55766
+  },
+  {
+   "id": "osm-node-2283621582",
+   "name": "The Garden",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Engenheiro Luis Gomes Cardim Sangirardi 20",
+   "hours": "Tu-Th 18:00-23:30, Fr 18:00-00:30, Sa 12:00-00:30, Su 18:00-00:30",
+   "lat": -23.57901,
+   "lon": -46.62928
+  },
+  {
+   "id": "osm-node-6736650585",
+   "name": "Bar Charles Edward",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Miriti",
+   "hours": "Tu-Fr 18:00-03:30; Sa 20:00-04:30",
+   "lat": -23.59033,
+   "lon": -46.68263
+  },
+  {
+   "id": "osm-node-10693833806",
+   "name": "Casa Híbrida",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Doutor Arnaldo 1620",
+   "hours": "Fr 16:00-22:00; Su,Sa 12:00-22:00",
+   "lat": -23.54983,
+   "lon": -46.67928
+  },
+  {
+   "id": "osm-node-6856197181",
+   "name": "Feirinha Bar",
+   "cat": "Bar",
+   "hood": "Vila Nova Conceição",
+   "address": "Rua Cavazzola 92",
+   "hours": "",
+   "lat": -23.59779,
+   "lon": -46.67647
+  },
+  {
+   "id": "osm-way-297032310",
+   "name": "Kennedy Gastrobar",
+   "cat": "Bar",
+   "hood": "Parque dos Pássaros",
+   "address": "Avenida Robert Kennedy 1756",
+   "hours": "Th-Fr 18:00-22:00; Sa 11:00-22:00; Su,PH  11:00-18:00",
+   "lat": -23.70601,
+   "lon": -46.57612
+  },
+  {
+   "id": "osm-node-6652315310",
+   "name": "Letz Bar",
+   "cat": "Bar",
+   "hood": "Pinheiros",
+   "address": "Rua Inácio Pereira da Rocha 351",
+   "hours": "Mo-Su 08:00-23:00",
+   "lat": -23.56041,
+   "lon": -46.69004
+  },
+  {
+   "id": "osm-node-3526992925",
+   "name": "Pita bar e kebab",
+   "cat": "Bar",
+   "hood": "Pinheiros",
+   "address": "Rua Francisco Leitão 290",
+   "hours": "Mo-We 11:30-23:30; Th-Sa 11:30-00:00; Su 11:30-22:30",
+   "lat": -23.56208,
+   "lon": -46.68051
+  },
+  {
+   "id": "osm-way-1576934088",
+   "name": "Raposa Rovigo",
+   "cat": "Bar",
+   "hood": "Nova Petrópolis",
+   "address": "Rua Manoel da Nóbrega 30",
+   "hours": "Th 17:00-23:00; Fr 17:00-24:00; Sa 14:00-24:00,00:00-01:00; Su 15:00-23:00; PH off",
+   "lat": -23.70666,
+   "lon": -46.54814
+  },
+  {
+   "id": "osm-way-464247862",
+   "name": "Sextou",
+   "cat": "Bar",
+   "hood": "Pari",
+   "address": "Rua Cachoeira 1726",
+   "hours": "",
+   "lat": -23.52783,
+   "lon": -46.6132
+  },
+  {
+   "id": "osm-node-4213244538",
+   "name": "Tisco",
+   "cat": "Bar",
+   "hood": "Santa Cecília",
+   "address": "Rua Martim Francisco 162",
+   "hours": "",
+   "lat": -23.53876,
+   "lon": -46.65202
+  },
+  {
+   "id": "osm-way-1307300431",
+   "name": "ABC Bailão",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Marquês de Itu 182",
+   "hours": "",
+   "lat": -23.54376,
+   "lon": -46.64601
+  },
+  {
+   "id": "osm-node-11265614385",
+   "name": "Adega Tubarão K-zinhas",
+   "cat": "Bar",
+   "hood": "Jardim Santo André",
+   "address": "Rua Quatorze de Junho 219",
+   "hours": "24/7",
+   "lat": -23.69949,
+   "lon": -46.49866
+  },
+  {
+   "id": "osm-node-2637738149",
+   "name": "Asterix",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Alameda Joaquim Eugênio de Lima 575",
+   "hours": "",
+   "lat": -23.56669,
+   "lon": -46.65128
+  },
+  {
+   "id": "osm-node-12780040822",
+   "name": "Bar do Manoel",
+   "cat": "Bar",
+   "hood": "Bela Vista",
+   "address": "Rua Rocha 180",
+   "hours": "Mo-Su 10:00-22:00",
+   "lat": -23.55796,
+   "lon": -46.64983
+  },
+  {
+   "id": "osm-node-1056698096",
+   "name": "Boteco da Glória",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Alameda Joaquim Eugênio de Lima 1714",
+   "hours": "We-Sa 11:30-01:00; Su 11:30-20:00; Mo 11:30-18:00; Tu 11:30-22:00",
+   "lat": -23.57232,
+   "lon": -46.65686
+  },
+  {
+   "id": "osm-way-1135437649",
+   "name": "Boteco dos Amigos",
+   "cat": "Bar",
+   "hood": "Vila Medeiros",
+   "address": "Rua Francisco de Medeiros Jordão 126",
+   "hours": "Mo-Sa 08:00-20:00; Su 08:00-14:00",
+   "lat": -23.49534,
+   "lon": -46.58677
+  },
+  {
+   "id": "osm-node-4510838660",
+   "name": "Boteco Ouzar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Visconde de Pirajá 4",
+   "hours": "",
+   "lat": -23.59821,
+   "lon": -46.61274
+  },
+  {
+   "id": "osm-node-12065345387",
+   "name": "Canhota Mercearia Sustentável",
+   "cat": "Bar",
+   "hood": "Bela Vista",
+   "address": "R. Treze de Maio 772",
+   "hours": "Th-Su 19:00-23:00",
+   "lat": -23.55999,
+   "lon": -46.64637
+  },
+  {
+   "id": "osm-node-14183773565",
+   "name": "CASA CREMOLAB",
+   "cat": "Bar",
+   "hood": "VILA METALURGICA",
+   "address": "Avenida Utinga 1143",
+   "hours": "Th-Sa 20:00-03:00",
+   "lat": -23.62355,
+   "lon": -46.53692
+  },
+  {
+   "id": "osm-node-6693317450",
+   "name": "Debruer Bar Cervejas Artesanais",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Girassol 825",
+   "hours": "",
+   "lat": -23.55217,
+   "lon": -46.69163
+  },
+  {
+   "id": "osm-node-12840603301",
+   "name": "Espaço Zebra",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Major Diogo 237",
+   "hours": "Fr-Sa 19:00-23:00",
+   "lat": -23.55624,
+   "lon": -46.64282
+  },
+  {
+   "id": "osm-node-5249431521",
+   "name": "High Line Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Girassol 144",
+   "hours": "",
+   "lat": -23.55722,
+   "lon": -46.68786
+  },
+  {
+   "id": "osm-way-1231965099",
+   "name": "Hillarius Comedy Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Dom Pedro II 1051",
+   "hours": "",
+   "lat": -23.64684,
+   "lon": -46.53747
+  },
+  {
+   "id": "osm-node-14365798372",
+   "name": "Tia da Pinga",
+   "cat": "Bar",
+   "hood": "Vila Mariana",
+   "address": "Rua Doutor Álvaro Alvim 207",
+   "hours": "Mo-Fr 10:00-23:00; Sa 15:00-23:00",
+   "lat": -23.58999,
+   "lon": -46.64122
+  },
+  {
+   "id": "osm-node-2274548049",
+   "name": "Bar Amigo Giannotti",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Santo Antônio 1106",
+   "hours": "",
+   "lat": -23.55417,
+   "lon": -46.64765
+  },
+  {
+   "id": "osm-node-14380708601",
+   "name": "Bar Bonsucesso",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Oratório 749",
+   "hours": "Mo-Sa 08:00-02:00; Su 19:00-02:00",
+   "lat": -23.64161,
+   "lon": -46.52446
+  },
+  {
+   "id": "osm-node-2942867268",
+   "name": "Bar da Villa",
+   "cat": "Bar",
+   "hood": "Moema",
+   "address": "Rua Afonso Brás 621",
+   "hours": "",
+   "lat": -23.59543,
+   "lon": -46.66991
+  },
+  {
+   "id": "osm-way-732439667",
+   "name": "Bar do Bolinho",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua João Pessoa 262",
+   "hours": "Mo-We 11:00-22:40; Th-Sa 11:00-23:00; Su 11:00-22:00; PH off",
+   "lat": -23.71029,
+   "lon": -46.54874
+  },
+  {
+   "id": "osm-way-1211155486",
+   "name": "Bar do C eara",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Padre Saboia de Medeiros 39",
+   "hours": "Mo-Su 08:00-01:00",
+   "lat": -23.50044,
+   "lon": -46.58965
+  },
+  {
+   "id": "osm-node-4699788890",
+   "name": "Bar do Piauí",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Maria Amélia 15",
+   "hours": "Mo-Su 11:00-02:00",
+   "lat": -23.71512,
+   "lon": -46.67875
+  },
+  {
+   "id": "osm-node-2784660851",
+   "name": "Bar do Zé Gordo",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Clodomiro Amazonas 321",
+   "hours": "",
+   "lat": -23.5873,
+   "lon": -46.67905
+  },
+  {
+   "id": "osm-node-5299915221",
+   "name": "Bar e Bilhar Só Nós Dois",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Alagoas 600",
+   "hours": "Mo-Su 09:00-23:00",
+   "lat": -23.61191,
+   "lon": -46.57382
+  },
+  {
+   "id": "osm-node-1738042648",
+   "name": "Bar Original",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Graúna 137",
+   "hours": "",
+   "lat": -23.6,
+   "lon": -46.67281
+  },
+  {
+   "id": "osm-way-1221374243",
+   "name": "Barão de Itararé",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Peixoto Gomide 155",
+   "hours": "",
+   "lat": -23.5553,
+   "lon": -46.65531
+  },
+  {
+   "id": "osm-node-6530576385",
+   "name": "Boteco Sao Bento",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Mourato Coelho 1060",
+   "hours": "",
+   "lat": -23.5586,
+   "lon": -46.69092
+  },
+  {
+   "id": "osm-node-4528921089",
+   "name": "BrewDog Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Coropé 41",
+   "hours": "",
+   "lat": -23.56128,
+   "lon": -46.69395
+  },
+  {
+   "id": "osm-node-3873686200",
+   "name": "Café Piu Piu",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Treze de Maio 134",
+   "hours": "",
+   "lat": -23.55419,
+   "lon": -46.64696
+  },
+  {
+   "id": "osm-node-13864318503",
+   "name": "Candeia",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Treze de Maio 570",
+   "hours": "Mo-Th off; Fr 19:00-02:00; Sa 15:00-02:00; Su 16:00-24:00",
+   "lat": -23.55822,
+   "lon": -46.64663
+  },
+  {
+   "id": "osm-node-5980471071",
+   "name": "Central Panelaço",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Conselheiro Carrão 451",
+   "hours": "12:00-20:00; Mo 14:00-20:00; Su off",
+   "lat": -23.55792,
+   "lon": -46.64661
+  },
+  {
+   "id": "osm-node-2980377663",
+   "name": "Coyotte Country Rock Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Olegário Herculano 190",
+   "hours": "Mo-Su 18:00-24:00",
+   "lat": -23.68241,
+   "lon": -46.55798
+  },
+  {
+   "id": "osm-node-4141286090",
+   "name": "Didiu's Pizzaria",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Ascânio Meo 38",
+   "hours": "Mo-Su 18:00-00:00",
+   "lat": -23.73454,
+   "lon": -46.67763
+  },
+  {
+   "id": "osm-relation-20352813",
+   "name": "Dom Ramiro",
+   "cat": "Bar",
+   "hood": "Santana",
+   "address": "Rua Doutor César 105",
+   "hours": "",
+   "lat": -23.50277,
+   "lon": -46.62742
+  },
+  {
+   "id": "osm-node-4998276921",
+   "name": "Estação Central Foods Drinks and Music",
+   "cat": "Bar",
+   "hood": "Centro",
+   "address": "Rua Padre Lustosa",
+   "hours": "",
+   "lat": -23.70858,
+   "lon": -46.55208
+  },
+  {
+   "id": "osm-node-2299038649",
+   "name": "Excelentíssimo",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Ramos Batista 491",
+   "hours": "",
+   "lat": -23.5949,
+   "lon": -46.68327
+  },
+  {
+   "id": "osm-node-2637741869",
+   "name": "Inferno Club",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Augusta 501",
+   "hours": "",
+   "lat": -23.55155,
+   "lon": -46.65077
+  },
+  {
+   "id": "osm-node-6670536632",
+   "name": "Na Madá",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Aspicuelta 436",
+   "hours": "",
+   "lat": -23.55756,
+   "lon": -46.68957
+  },
+  {
+   "id": "osm-node-2637741851",
+   "name": "Outs",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Augusta 486",
+   "hours": "",
+   "lat": -23.55138,
+   "lon": -46.65071
+  },
+  {
+   "id": "osm-way-1454851102",
+   "name": "Paraiso Chic Bar",
+   "cat": "Bar",
+   "hood": "Paraisópolis",
+   "address": "Rua Melchior Giola",
+   "hours": "",
+   "lat": -23.61674,
+   "lon": -46.72632
+  },
+  {
+   "id": "osm-way-1218157412",
+   "name": "Quai D'Orsay",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Haddock Lobo 932",
+   "hours": "Tu-Sa 15:00-00:00",
+   "lat": -23.56006,
+   "lon": -46.66409
+  },
+  {
+   "id": "osm-node-5016836032",
+   "name": "Rubi Wine Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Alameda Jaú 1595",
+   "hours": "Mo-Fr 12:00-00:00; Sa 19:00-01:00",
+   "lat": -23.55965,
+   "lon": -46.66244
+  },
+  {
+   "id": "osm-node-1846150927",
+   "name": "The Clock Rock Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Turiassú 806",
+   "hours": "",
+   "lat": -23.53261,
+   "lon": -46.67078
+  },
+  {
+   "id": "osm-node-5065241356",
+   "name": "The Punch bar",
+   "cat": "Bar",
+   "hood": "Jardim Paulista",
+   "address": "Galeria Artur Guimarães 13",
+   "hours": "",
+   "lat": -23.56855,
+   "lon": -46.64941
+  },
+  {
+   "id": "osm-node-6873217915",
+   "name": "Todos os Santos",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Aspicuelta 585",
+   "hours": "",
+   "lat": -23.55844,
+   "lon": -46.6907
+  },
+  {
+   "id": "osm-node-6383763705",
+   "name": "Adega Alentejana",
+   "cat": "Bar",
+   "hood": "Cidade Monções",
+   "address": "Rua Cincinati 10",
+   "hours": "",
+   "lat": -23.61065,
+   "lon": -46.68813
+  },
+  {
+   "id": "osm-node-8735292180",
+   "name": "Adega Engenheiro",
+   "cat": "Bar",
+   "hood": "imirim",
+   "address": "Rua Fortunato Minozzi 158",
+   "hours": "",
+   "lat": -23.48802,
+   "lon": -46.65388
+  },
+  {
+   "id": "osm-node-9784517811",
+   "name": "Altas Horas Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua José Peres Campelo",
+   "hours": "Mo-Su 09:00-21:00",
+   "lat": -23.49916,
+   "lon": -46.71561
+  },
+  {
+   "id": "osm-way-1133901596",
+   "name": "Anastacio Bar",
+   "cat": "Bar",
+   "hood": "Parque São Domingos",
+   "address": "Avenida do Anastácio 1861",
+   "hours": "",
+   "lat": -23.49257,
+   "lon": -46.73743
+  },
+  {
+   "id": "osm-node-5283668423",
+   "name": "Badejo",
+   "cat": "Bar",
+   "hood": "Moema",
+   "address": "Avenida Moema 265",
+   "hours": "",
+   "lat": -23.60463,
+   "lon": -46.65829
+  },
+  {
+   "id": "osm-way-1364065556",
+   "name": "Bar Aconchegante",
+   "cat": "Bar",
+   "hood": "Santa Cecilia",
+   "address": "Rua Jesuíno Pascoal 35",
+   "hours": "",
+   "lat": -23.54048,
+   "lon": -46.64957
+  },
+  {
+   "id": "osm-node-6042956060",
+   "name": "Bar das Batidas",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Padre Carvalho 799",
+   "hours": "Mo-Sa 11:30-01:00; Su 16:00-23:00",
+   "lat": -23.56707,
+   "lon": -46.69643
+  },
+  {
+   "id": "osm-way-1110389452",
+   "name": "Bar do Alemão",
+   "cat": "Bar",
+   "hood": "Moema",
+   "address": "Avenida Juriti 651",
+   "hours": "",
+   "lat": -23.60177,
+   "lon": -46.66184
+  },
+  {
+   "id": "osm-node-2933200899",
+   "name": "Bar do Boi",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Carnot 407",
+   "hours": "07:00-22:00",
+   "lat": -23.53121,
+   "lon": -46.62238
+  },
+  {
+   "id": "osm-way-1368086200",
+   "name": "Bar do Julião",
+   "cat": "Bar",
+   "hood": "Pinheiros",
+   "address": "Rua Amaro Cavalheiro 419",
+   "hours": "",
+   "lat": -23.56909,
+   "lon": -46.69917
+  },
+  {
+   "id": "osm-node-5221741616",
+   "name": "Bar do Léo",
+   "cat": "Bar",
+   "hood": "Santa Ifigênia",
+   "address": "Rua Aurora 100",
+   "hours": "",
+   "lat": -23.53834,
+   "lon": -46.63786
+  },
+  {
+   "id": "osm-way-464244646",
+   "name": "Bar e Restaurante do Pescoço",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Canindé 597",
+   "hours": "Mo-Su 05:30-00:30",
+   "lat": -23.52927,
+   "lon": -46.62295
+  },
+  {
+   "id": "osm-way-1426732877",
+   "name": "Bar Fenix",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Carijós",
+   "hours": "Mo-Fr 06:00-21:00; Sa 06:00-24:00",
+   "lat": -23.52179,
+   "lon": -46.68761
+  },
+  {
+   "id": "osm-way-1364065555",
+   "name": "Bar Moela",
+   "cat": "Bar",
+   "hood": "Santa Cecilia",
+   "address": "Rua Canuto do Val 136",
+   "hours": "",
+   "lat": -23.54021,
+   "lon": -46.65185
+  },
+  {
+   "id": "osm-way-1305314481",
+   "name": "Bar Pé na Lapa",
+   "cat": "Bar",
+   "hood": "Vila Romana",
+   "address": "Rua Coriolano 336",
+   "hours": "",
+   "lat": -23.52489,
+   "lon": -46.68871
+  },
+  {
+   "id": "osm-way-567593384",
+   "name": "Bar São Bernardo",
+   "cat": "Bar",
+   "hood": "Chacara Inglesa",
+   "address": "Avenida Índico",
+   "hours": "",
+   "lat": -23.69108,
+   "lon": -46.55978
+  },
+  {
+   "id": "osm-way-1556662643",
+   "name": "Bario",
+   "cat": "Bar",
+   "hood": "Santo Amaro",
+   "address": "Avenida Washington Luís 1860",
+   "hours": "",
+   "lat": -23.65309,
+   "lon": -46.68827
+  },
+  {
+   "id": "osm-way-1152299425",
+   "name": "Baron Diversidade",
+   "cat": "Bar",
+   "hood": "Consolação",
+   "address": "Rua Augusta 1273",
+   "hours": "",
+   "lat": -23.55528,
+   "lon": -46.65702
+  },
+  {
+   "id": "osm-node-7515638137",
+   "name": "Beco do Espeto",
+   "cat": "Bar",
+   "hood": "Vila Nova Conceição",
+   "address": "Rua Soares de Barros 80",
+   "hours": "",
+   "lat": -23.5897,
+   "lon": -46.68017
+  },
+  {
+   "id": "osm-node-12135831669",
+   "name": "Beer4u Higienópolis",
+   "cat": "Bar",
+   "hood": "Vila Buarque",
+   "address": "Rua Martinico Prado 172",
+   "hours": "",
+   "lat": -23.54263,
+   "lon": -46.65301
+  },
+  {
+   "id": "osm-node-4327544192",
+   "name": "Bigode",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Goias",
+   "hours": "Mo-Su 09:00-03:00",
+   "lat": -23.61637,
+   "lon": -46.57257
+  },
+  {
+   "id": "osm-node-9411029865",
+   "name": "Black Seep Bar",
+   "cat": "Bar",
+   "hood": "Vila Maria",
+   "address": "Avenida Guilherme Cotching 711A",
+   "hours": "",
+   "lat": -23.522,
+   "lon": -46.59316
+  },
+  {
+   "id": "osm-way-427354336",
+   "name": "Blanco Bar",
+   "cat": "Bar",
+   "hood": "Vila Mariana",
+   "address": "Rua Estela 723",
+   "hours": "",
+   "lat": -23.58014,
+   "lon": -46.64758
+  },
+  {
+   "id": "osm-node-6949778925",
+   "name": "Boteco Amélia",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Praça da Colina 15",
+   "hours": "",
+   "lat": -23.71741,
+   "lon": -46.56543
+  },
+  {
+   "id": "osm-way-1043503333",
+   "name": "Boteco Bragantino",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Reverendo Israel Vieira Ferreira 325",
+   "hours": "07:00 - 21:00",
+   "lat": -23.49294,
+   "lon": -46.58361
+  },
+  {
+   "id": "osm-node-13850070549",
+   "name": "Boteco Caju Limão Itaim",
+   "cat": "Bar",
+   "hood": "Itaim Bibi",
+   "address": "Rua Pedroso Alvarenga 1111",
+   "hours": "",
+   "lat": -23.58262,
+   "lon": -46.68129
+  },
+  {
+   "id": "osm-way-1018779171",
+   "name": "Boteco do Bahia Espetinhos",
+   "cat": "Bar",
+   "hood": "Vila Maria",
+   "address": "Rua Curuçá 900",
+   "hours": "",
+   "lat": -23.5148,
+   "lon": -46.58787
+  },
+  {
+   "id": "osm-node-14386859925",
+   "name": "Boteco do Jorjão",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Brigadeiro Luís Antônio 2401",
+   "hours": "Mo-Fr",
+   "lat": -23.5687,
+   "lon": -46.64968
+  },
+  {
+   "id": "osm-node-12120316848",
+   "name": "Boteco Mondego",
+   "cat": "Bar",
+   "hood": "Vila Buarque",
+   "address": "Rua Barão de Tatuí 167",
+   "hours": "",
+   "lat": -23.53736,
+   "lon": -46.6535
+  },
+  {
+   "id": "osm-way-1074590717",
+   "name": "Boteco Rei do Rio",
+   "cat": "Bar",
+   "hood": "Perdizes",
+   "address": "Rua Caiubi 1249",
+   "hours": "",
+   "lat": -23.53587,
+   "lon": -46.67892
+  },
+  {
+   "id": "osm-way-1075524770",
+   "name": "Caju Verde",
+   "cat": "Bar",
+   "hood": "Perdizes",
+   "address": "Rua Iperoig 771",
+   "hours": "",
+   "lat": -23.53938,
+   "lon": -46.67867
+  },
+  {
+   "id": "osm-node-9468809210",
+   "name": "Caribe Bar",
+   "cat": "Bar",
+   "hood": "Santana",
+   "address": "Rua Duarte de Azevedo 338",
+   "hours": "",
+   "lat": -23.50108,
+   "lon": -46.62264
+  },
+  {
+   "id": "osm-node-8719384595",
+   "name": "Casa D'Madá",
+   "cat": "Bar",
+   "hood": "Pinheiros",
+   "address": "Rua Fradique Coutinho 1127",
+   "hours": "",
+   "lat": -23.55772,
+   "lon": -46.69046
+  },
+  {
+   "id": "osm-way-714040426",
+   "name": "Casa do Lusa",
+   "cat": "Bar",
+   "hood": "Vila Guilherme",
+   "address": "Rua Coronel Antônio Ferraz 194",
+   "hours": "",
+   "lat": -23.51348,
+   "lon": -46.60731
+  },
+  {
+   "id": "osm-way-1417738113",
+   "name": "Cecília Embriagada",
+   "cat": "Bar",
+   "hood": "Santa Cecília",
+   "address": "Rua Barão de Tatuí 115",
+   "hours": "",
+   "lat": -23.53705,
+   "lon": -46.65331
+  },
+  {
+   "id": "osm-way-1389581666",
+   "name": "Chopperia Mondego",
+   "cat": "Bar",
+   "hood": "Santa Cecília",
+   "address": "Rua das Palmeiras 382",
+   "hours": "",
+   "lat": -23.53635,
+   "lon": -46.65229
+  },
+  {
+   "id": "osm-way-1076693792",
+   "name": "Empanadas Argentinas",
+   "cat": "Bar",
+   "hood": "Perdizes",
+   "address": "Rua Iperoig 447",
+   "hours": "",
+   "lat": -23.5369,
+   "lon": -46.6769
+  },
+  {
+   "id": "osm-node-4945788534",
+   "name": "Eu Tu Eles Bar",
+   "cat": "Bar",
+   "hood": "Jardim Paulista",
+   "address": "Alameda Joaquim Eugênio de Lima 612",
+   "hours": "",
+   "lat": -23.56672,
+   "lon": -46.65164
+  },
+  {
+   "id": "osm-way-1209866612",
+   "name": "Famoso Bar do Justo",
+   "cat": "Bar",
+   "hood": "Santana",
+   "address": "Rua Alferes Magalhães 43",
+   "hours": "",
+   "lat": -23.50513,
+   "lon": -46.62597
+  },
+  {
+   "id": "osm-node-2622533015",
+   "name": "Filial Bar",
+   "cat": "Bar",
+   "hood": "Vila Madalena",
+   "address": "Rua Fidalga 254",
+   "hours": "",
+   "lat": -23.55718,
+   "lon": -46.68925
+  },
+  {
+   "id": "osm-way-414737929",
+   "name": "Flora Bar",
+   "cat": "Bar",
+   "hood": "Cerqueira César",
+   "address": "Rua Padre João Manuel 795",
+   "hours": "",
+   "lat": -23.56436,
+   "lon": -46.66458
+  },
+  {
+   "id": "osm-way-1393060005",
+   "name": "Gaz Burning Bar",
+   "cat": "Bar",
+   "hood": "Água Branca",
+   "address": "Avenida Santa Marina 213",
+   "hours": "",
+   "lat": -23.52227,
+   "lon": -46.68708
+  },
+  {
+   "id": "osm-node-8421849827",
+   "name": "Hotel Bar",
+   "cat": "Bar",
+   "hood": "Consolação",
+   "address": "Rua Matias Aires 78",
+   "hours": "",
+   "lat": -23.55578,
+   "lon": -46.65715
+  },
+  {
+   "id": "osm-way-421574906",
+   "name": "Jiboia",
+   "cat": "Bar",
+   "hood": "Santa Cecília",
+   "address": "Rua Barão de Tatuí 390",
+   "hours": "",
+   "lat": -23.5393,
+   "lon": -46.65449
+  },
+  {
+   "id": "osm-way-421574626",
+   "name": "Krout Bar",
+   "cat": "Bar",
+   "hood": "Santa Cecília",
+   "address": "Rua Barão de Tatuí 405",
+   "hours": "",
+   "lat": -23.53952,
+   "lon": -46.65409
+  },
+  {
+   "id": "osm-node-13853094627",
+   "name": "KuroMoon 黒문",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Teixeira da Silva 596",
+   "hours": "Mo-Sa 19:00-23:00",
+   "lat": -23.57269,
+   "lon": -46.64945
+  },
+  {
+   "id": "osm-node-2744231996",
+   "name": "Lanchonete Patiná",
+   "cat": "Bar",
+   "hood": "Consolação",
+   "address": "Rua Augusta 677",
+   "hours": "",
+   "lat": -23.55208,
+   "lon": -46.65243
+  },
+  {
+   "id": "osm-way-468882169",
+   "name": "Machado Restaurante",
+   "cat": "Bar",
+   "hood": "Alto da Mooca",
+   "address": "Rua Rui Martins 453",
+   "hours": "",
+   "lat": -23.56628,
+   "lon": -46.58774
+  },
+  {
+   "id": "osm-way-1373108074",
+   "name": "Meu Querido Bar",
+   "cat": "Bar",
+   "hood": "Barra Funda",
+   "address": "Rua Barra Funda 1076",
+   "hours": "",
+   "lat": -23.52646,
+   "lon": -46.66002
+  },
+  {
+   "id": "osm-way-1373108073",
+   "name": "Oxente Bar Nordestino",
+   "cat": "Bar",
+   "hood": "Barra Funda",
+   "address": "Rua Barra Funda 1086",
+   "hours": "",
+   "lat": -23.52638,
+   "lon": -46.66014
+  },
+  {
+   "id": "osm-node-12120266065",
+   "name": "Pé na Lapa",
+   "cat": "Bar",
+   "hood": "Vila Romana",
+   "address": "Rua Coriolano 336",
+   "hours": "",
+   "lat": -23.526,
+   "lon": -46.6886
+  },
+  {
+   "id": "osm-node-11234830114",
+   "name": "Pico do Anhangá",
+   "cat": "Bar",
+   "hood": "Santa Teresinha",
+   "address": "R. Mato Grosso 36",
+   "hours": "",
+   "lat": -23.63562,
+   "lon": -46.53464
+  },
+  {
+   "id": "osm-node-1747564182",
+   "name": "Pier Paulista",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Alameda Joaquim Eugênio de Lima 571",
+   "hours": "Mo-Fr 08:00-02:00; Sa,Su closed",
+   "lat": -23.56665,
+   "lon": -46.65124
+  },
+  {
+   "id": "osm-way-714643945",
+   "name": "Pilequinhos",
+   "cat": "Bar",
+   "hood": "Vila Maria",
+   "address": "Rua Curuçá 897",
+   "hours": "",
+   "lat": -23.51464,
+   "lon": -46.5876
+  },
+  {
+   "id": "osm-way-1062604585",
+   "name": "Ponto Final",
+   "cat": "Bar",
+   "hood": "Perdizes",
+   "address": "Rua Diana 613",
+   "hours": "",
+   "lat": -23.53383,
+   "lon": -46.68152
+  },
+  {
+   "id": "osm-node-10942773106",
+   "name": "Prainha (antigo Comida de Buteco)",
+   "cat": "Bar",
+   "hood": "Higienópolis",
+   "address": "Rua Martinico Prado 344",
+   "hours": "",
+   "lat": -23.54259,
+   "lon": -46.65468
+  },
+  {
+   "id": "osm-node-3588207433",
+   "name": "Pub 70",
+   "cat": "Bar",
+   "hood": "Edu Chaves",
+   "address": "Avenida Edú Chaves 1759",
+   "hours": "",
+   "lat": -23.48217,
+   "lon": -46.56601
+  },
+  {
+   "id": "osm-way-1198667077",
+   "name": "QG dos Amigos",
+   "cat": "Bar",
+   "hood": "Vila Medeiros",
+   "address": "Avenida Conceição 3267",
+   "hours": "",
+   "lat": -23.49584,
+   "lon": -46.58575
+  },
+  {
+   "id": "osm-way-715144049",
+   "name": "Quintal do Baba",
+   "cat": "Bar",
+   "hood": "Tatuapé",
+   "address": "Rua Azevedo Soares 220",
+   "hours": "",
+   "lat": -23.55063,
+   "lon": -46.57448
+  },
+  {
+   "id": "osm-node-4818371106",
+   "name": "REC - Igreja Pentecostal Restauração em Cristo",
+   "cat": "Bar",
+   "hood": "Vila California",
+   "address": "Rua Francisco Rebelo 500",
+   "hours": "",
+   "lat": -23.60392,
+   "lon": -46.56093
+  },
+  {
+   "id": "osm-node-6681941782",
+   "name": "Salve Jorge",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Aspicuelta 544",
+   "hours": "17:00-01:00",
+   "lat": -23.55816,
+   "lon": -46.69057
+  },
+  {
+   "id": "osm-way-714643947",
+   "name": "Santo Trago Cervejeria",
+   "cat": "Bar",
+   "hood": "Vila Maria",
+   "address": "Rua Curuçá 899",
+   "hours": "",
+   "lat": -23.51457,
+   "lon": -46.5877
+  },
+  {
+   "id": "osm-node-4545254075",
+   "name": "Shiba's",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Nossa Senhora do Loreto 629",
+   "hours": "Mo-Sa 09:00-22:00",
+   "lat": -23.48955,
+   "lon": -46.58495
+  },
+  {
+   "id": "osm-way-1484616685",
+   "name": "Sirius Louge Bar",
+   "cat": "Bar",
+   "hood": "Jardim amalia",
+   "address": "Avenida Felipe Carrillo Puerto 3",
+   "hours": "",
+   "lat": -23.66664,
+   "lon": -46.79148
+  },
+  {
+   "id": "osm-node-11110878885",
+   "name": "Taquarica Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua José do Patrocínio 20",
+   "hours": "Mo-Sa 12:30-22:00",
+   "lat": -23.57636,
+   "lon": -46.63415
+  },
+  {
+   "id": "osm-node-6551419960",
+   "name": "The raven",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Wisard 149",
+   "hours": "Mo-Su18:00-24:00",
+   "lat": -23.55483,
+   "lon": -46.68864
+  },
+  {
+   "id": "osm-node-12135831671",
+   "name": "Van Grogh Bar",
+   "cat": "Bar",
+   "hood": "Vila Buarque",
+   "address": "Rua Frederico Abranches 96",
+   "hours": "",
+   "lat": -23.54061,
+   "lon": -46.64849
+  },
+  {
+   "id": "osm-node-4790923653",
+   "name": "Vindina Pizza Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Praça Ilo Ottani 5E",
+   "hours": "Mo-Su 17:00-23:00",
+   "lat": -23.52646,
+   "lon": -46.61207
+  },
+  {
+   "id": "osm-node-2299039494",
+   "name": "Wood's",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.5956,
+   "lon": -46.6827
+  },
+  {
+   "id": "osm-way-934327412",
+   "name": "Woodstock Rock",
+   "cat": "Bar",
+   "hood": "Centro",
+   "address": "Rua Américo Brasiliense",
+   "hours": "",
+   "lat": -23.71269,
+   "lon": -46.55258
+  },
+  {
+   "id": "osm-node-5139974821",
+   "name": "Bar dois irmãos",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Demóstenes 55",
+   "hours": "",
+   "lat": -23.61327,
+   "lon": -46.67752
+  },
+  {
+   "id": "osm-node-13849615560",
+   "name": "Bar Tchê!",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Padre Manoel da Nobrega 219",
+   "hours": "",
+   "lat": -23.65376,
+   "lon": -46.53453
+  },
+  {
+   "id": "osm-way-715144229",
+   "name": "Botuca",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Serra de Japi 560",
+   "hours": "",
+   "lat": -23.54423,
+   "lon": -46.56945
+  },
+  {
+   "id": "osm-way-1032126688",
+   "name": "D'Villas  Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Padre Vicente Melillo 1493",
+   "hours": "",
+   "lat": -23.5591,
+   "lon": -46.78159
+  },
+  {
+   "id": "osm-node-4831087922",
+   "name": "Delirium Café São Paulo",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Ferreira de Araújo 589",
+   "hours": "",
+   "lat": -23.56292,
+   "lon": -46.69791
+  },
+  {
+   "id": "osm-way-1271252825",
+   "name": "Fechado Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Bela Cintra 676",
+   "hours": "",
+   "lat": -23.55368,
+   "lon": -46.65896
+  },
+  {
+   "id": "osm-node-13877951004",
+   "name": "Praça Figueiras",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua das Figueiras 1149",
+   "hours": "",
+   "lat": -23.64769,
+   "lon": -46.54085
+  },
+  {
+   "id": "osm-way-1069024952",
+   "name": "RR",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Cristiano Angeli 194",
+   "hours": "",
+   "lat": -23.72024,
+   "lon": -46.56517
+  },
+  {
+   "id": "osm-node-5595301023",
+   "name": "Soul Botequim",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Padre Antônio José dos Santos 812",
+   "hours": "",
+   "lat": -23.61073,
+   "lon": -46.68591
+  },
+  {
+   "id": "osm-way-1584120284",
+   "name": "adega da esquina osasco",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Dona Blandina Ignês Júlio 120",
+   "hours": "",
+   "lat": -23.56261,
+   "lon": -46.78843
+  },
+  {
+   "id": "osm-way-286721708",
+   "name": "Al' Capone Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Kennedy 851",
+   "hours": "",
+   "lat": -23.68213,
+   "lon": -46.55786
+  },
+  {
+   "id": "osm-node-4919837924",
+   "name": "Al Janiah",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Rui Barbosa 269",
+   "hours": "",
+   "lat": -23.55747,
+   "lon": -46.64521
+  },
+  {
+   "id": "osm-node-4334938890",
+   "name": "Amusa",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Girassol 223",
+   "hours": "",
+   "lat": -23.55675,
+   "lon": -46.68839
+  },
+  {
+   "id": "osm-way-1302752357",
+   "name": "Aoka",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Duarte de Azevedo 162",
+   "hours": "",
+   "lat": -23.50102,
+   "lon": -46.62436
+  },
+  {
+   "id": "osm-node-5022327353",
+   "name": "Arouca Bar & Café",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Doutor Bettencourt Rodrigues 21",
+   "hours": "",
+   "lat": -23.54966,
+   "lon": -46.63092
+  },
+  {
+   "id": "osm-node-4831718235",
+   "name": "Arouche Beer Sports Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Largo do Arouche 120",
+   "hours": "",
+   "lat": -23.54017,
+   "lon": -46.64491
+  },
+  {
+   "id": "osm-node-5267025321",
+   "name": "At Nine",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua da Consolação 2885",
+   "hours": "",
+   "lat": -23.55843,
+   "lon": -46.66578
+  },
+  {
+   "id": "osm-way-1384382704",
+   "name": "Balsa",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Capitão Salomão 26",
+   "hours": "",
+   "lat": -23.54284,
+   "lon": -46.63664
+  },
+  {
+   "id": "osm-node-4992752384",
+   "name": "Bambu",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Haddock Lobo 71",
+   "hours": "",
+   "lat": -23.55464,
+   "lon": -46.65805
+  },
+  {
+   "id": "osm-way-1478481224",
+   "name": "Banqueta Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Aspicuelta 202",
+   "hours": "",
+   "lat": -23.55638,
+   "lon": -46.68767
+  },
+  {
+   "id": "osm-way-1304074056",
+   "name": "Bar 69",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Largo Santa Cecília 69",
+   "hours": "",
+   "lat": -23.53962,
+   "lon": -46.64969
+  },
+  {
+   "id": "osm-way-1478481225",
+   "name": "Bar Alto",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Aspicuelta 194",
+   "hours": "",
+   "lat": -23.55635,
+   "lon": -46.68761
+  },
+  {
+   "id": "osm-node-4562144589",
+   "name": "Bar Ambar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Cunha Gago 129",
+   "hours": "",
+   "lat": -23.56727,
+   "lon": -46.69051
+  },
+  {
+   "id": "osm-node-1056659344",
+   "name": "Bar Casa de Francisca",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Al. José Maria Lisboa 190",
+   "hours": "",
+   "lat": -23.57072,
+   "lon": -46.6548
+  },
+  {
+   "id": "osm-node-4362935492",
+   "name": "Bar da Rita",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida andromeda",
+   "hours": "",
+   "lat": -23.60774,
+   "lon": -46.45671
+  },
+  {
+   "id": "osm-node-1770073768",
+   "name": "Bar das Portuguesas",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Madre de Deus 1645",
+   "hours": "",
+   "lat": -23.56738,
+   "lon": -46.5886
+  },
+  {
+   "id": "osm-way-1531285443",
+   "name": "Bar do Boca",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Carneiro da Cunha 495",
+   "hours": "",
+   "lat": -23.61736,
+   "lon": -46.6359
+  },
+  {
+   "id": "osm-node-5228767521",
+   "name": "Bar do Camelo",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Gastão da Cunha",
+   "hours": "",
+   "lat": -23.64365,
+   "lon": -46.66421
+  },
+  {
+   "id": "osm-node-2496725933",
+   "name": "Bar do Ceará",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Cotovia 750",
+   "hours": "",
+   "lat": -23.60842,
+   "lon": -46.66917
+  },
+  {
+   "id": "osm-way-1352391391",
+   "name": "Bar do clube",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Henrique Schaumann 312",
+   "hours": "",
+   "lat": -23.56185,
+   "lon": -46.67931
+  },
+  {
+   "id": "osm-node-1424656794",
+   "name": "Bar do Edu",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Baluarte",
+   "hours": "",
+   "lat": -23.60395,
+   "lon": -46.67702
+  },
+  {
+   "id": "osm-node-5173162222",
+   "name": "Bar do Gordo",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Brigadeiro Tobias 635",
+   "hours": "",
+   "lat": -23.53741,
+   "lon": -46.63456
+  },
+  {
+   "id": "osm-node-8522734663",
+   "name": "Bar do Jackson",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Alberto Byington 1683",
+   "hours": "",
+   "lat": -23.50055,
+   "lon": -46.58836
+  },
+  {
+   "id": "osm-node-3296605035",
+   "name": "Bar do João",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Onze de Junho",
+   "hours": "",
+   "lat": -23.60133,
+   "lon": -46.64562
+  },
+  {
+   "id": "osm-way-821495488",
+   "name": "Bar do Juarez",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Deputado Lacerda Franco 642",
+   "hours": "",
+   "lat": -23.55982,
+   "lon": -46.69268
+  },
+  {
+   "id": "osm-node-7609774406",
+   "name": "Bar do Mané",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Djalma Pessolato",
+   "hours": "",
+   "lat": -23.70658,
+   "lon": -46.68968
+  },
+  {
+   "id": "osm-way-1304074055",
+   "name": "Bar do Meio",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Largo Santa Cecília 77",
+   "hours": "",
+   "lat": -23.53965,
+   "lon": -46.64974
+  },
+  {
+   "id": "osm-node-2437630211",
+   "name": "Bar do Pedrão",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Estrada da Roseira Km, 6",
+   "hours": "",
+   "lat": -23.36574,
+   "lon": -46.61586
+  },
+  {
+   "id": "osm-node-6703484691",
+   "name": "Bar do Sacha",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Original 87",
+   "hours": "",
+   "lat": -23.55303,
+   "lon": -46.68779
+  },
+  {
+   "id": "osm-node-4590659393",
+   "name": "Bar do Seu Zé",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Fradique Coutinho 875",
+   "hours": "",
+   "lat": -23.55966,
+   "lon": -46.68905
+  },
+  {
+   "id": "osm-way-1350009147",
+   "name": "Bar dos Carecas",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Dom Luís Felipe de Orleans 137",
+   "hours": "",
+   "lat": -23.51433,
+   "lon": -46.59375
+  },
+  {
+   "id": "osm-way-1559170206",
+   "name": "Bar Drinks La Cabanã Club",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Tancredo 130",
+   "hours": "",
+   "lat": -23.50464,
+   "lon": -46.5976
+  },
+  {
+   "id": "osm-node-4602883690",
+   "name": "Bar e Café Joalva",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Carlos de Sousa Nazaré 297",
+   "hours": "",
+   "lat": -23.54036,
+   "lon": -46.6313
+  },
+  {
+   "id": "osm-node-4690390950",
+   "name": "Bar e Lanches",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Ipiranga 1254",
+   "hours": "",
+   "lat": -23.54017,
+   "lon": -46.63698
+  },
+  {
+   "id": "osm-node-4660442248",
+   "name": "Bar e Lanches Chapéu de Couro",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Formosa 55",
+   "hours": "",
+   "lat": -23.54766,
+   "lon": -46.63907
+  },
+  {
+   "id": "osm-way-1150798253",
+   "name": "Bar e Lanches Chibana",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua da Glória 252",
+   "hours": "",
+   "lat": -23.55546,
+   "lon": -46.63434
+  },
+  {
+   "id": "osm-node-4690390947",
+   "name": "Bar e Lanchonete Panela Cheia",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Ipiranga 1238",
+   "hours": "",
+   "lat": -23.54025,
+   "lon": -46.6371
+  },
+  {
+   "id": "osm-node-7257951698",
+   "name": "Bar e Restaurante Alvorada",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Cásper Líbero 589",
+   "hours": "",
+   "lat": -23.5363,
+   "lon": -46.63576
+  },
+  {
+   "id": "osm-node-3522278013",
+   "name": "Bar Gama",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Prates 657",
+   "hours": "",
+   "lat": -23.52825,
+   "lon": -46.63564
+  },
+  {
+   "id": "osm-node-7257951699",
+   "name": "Bar Lirio do Norte",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Cásper Líbero 595",
+   "hours": "",
+   "lat": -23.53625,
+   "lon": -46.63576
+  },
+  {
+   "id": "osm-way-1371063691",
+   "name": "Bar Snoke",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Praça Novo Mundo",
+   "hours": "",
+   "lat": -23.51708,
+   "lon": -46.56754
+  },
+  {
+   "id": "osm-node-3522291916",
+   "name": "Bar Tupam",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua José Paulino 26",
+   "hours": "",
+   "lat": -23.53352,
+   "lon": -46.63743
+  },
+  {
+   "id": "osm-node-2480793003",
+   "name": "Bartataria da Vovó",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Coronel Diogo 807",
+   "hours": "",
+   "lat": -23.57811,
+   "lon": -46.61999
+  },
+  {
+   "id": "osm-node-7041133825",
+   "name": "BEC",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Padre Garcia Velho 72",
+   "hours": "",
+   "lat": -23.5621,
+   "lon": -46.69344
+  },
+  {
+   "id": "osm-node-4992804788",
+   "name": "Bella Cintra II",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Matias Aires",
+   "hours": "",
+   "lat": -23.55397,
+   "lon": -46.65918
+  },
+  {
+   "id": "osm-node-5266445223",
+   "name": "Bem Gelada",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Augusta 2008",
+   "hours": "",
+   "lat": -23.55989,
+   "lon": -46.66218
+  },
+  {
+   "id": "osm-way-1116011151",
+   "name": "Béni Sushi Bar",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida Lavandisca 648",
+   "hours": "",
+   "lat": -23.60306,
+   "lon": -46.66425
+  },
+  {
+   "id": "osm-node-7606310600",
+   "name": "Biri Nait",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Cunha Gago 864",
+   "hours": "",
+   "lat": -23.56156,
+   "lon": -46.69429
+  },
+  {
+   "id": "osm-node-6535704536",
+   "name": "Blackyard",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Harmonia 245",
+   "hours": "",
+   "lat": -23.55576,
+   "lon": -46.68772
+  },
+  {
+   "id": "osm-node-6670690120",
+   "name": "Boteco São Conrado",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Rua Aspicuelta 51",
+   "hours": "",
+   "lat": -23.55579,
+   "lon": -46.68631
+  },
+  {
+   "id": "r13",
+   "name": "Alberta #3",
+   "cat": "Bar",
+   "hood": "Centro",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "r16",
+   "name": "Astor",
+   "cat": "Bar",
+   "hood": "Vila Madalena",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "r12",
+   "name": "Bar Brahma",
+   "cat": "Bar",
+   "hood": "São Paulo",
+   "address": "Avenida São João 665",
+   "hours": "",
+   "lat": -23.54234,
+   "lon": -46.6406
+  },
+  {
+   "id": "r14",
+   "name": "Tokyo",
+   "cat": "Bar",
+   "hood": "Centro",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "r17",
+   "name": "Veloso",
+   "cat": "Bar",
+   "hood": "Vila Mariana",
+   "address": "",
+   "hours": "",
+   "lat": null,
+   "lon": null
+  },
+  {
+   "id": "osm-node-7004330307",
+   "name": "Bar Astor",
+   "cat": "Pub",
+   "hood": "Vila Madalena",
+   "address": "Rua Delfina 163",
+   "hours": "Mo 18:00-00:00; Tu-We 18:00-02:00; Th-Sa 12:00-02:00; Su 12:00-19:00",
+   "lat": -23.55407,
+   "lon": -46.69423
+  },
+  {
+   "id": "osm-node-9694502083",
+   "name": "Dogma Itaim",
+   "cat": "Pub",
+   "hood": "Itaim Bibi",
+   "address": "Rua Urussuí 251",
+   "hours": "Tu-Th 16:00-24:00; Fr-Sa 12:00-24:00; Su 14:00-20:00",
+   "lat": -23.58557,
+   "lon": -46.67634
+  },
+  {
+   "id": "osm-node-11785009472",
+   "name": "Go Pub Brooklin",
+   "cat": "Pub",
+   "hood": "Brooklin",
+   "address": "Avenida Professor Vicente Rao 1175",
+   "hours": "Mo-Tu 12:00-15:00; We 12:00-15:00, 18:00-22:00; Th 12:00-15:00, 18:00-23:30; Fr 12:00-15:00, 18:00-02:00; Sa 12:00-17:00, 18:00-02:00; Su 12:00-17:00",
+   "lat": -23.63376,
+   "lon": -46.67952
+  },
+  {
+   "id": "osm-node-11642957815",
+   "name": "Shuffle Bar",
+   "cat": "Pub",
+   "hood": "Campos Elíseos",
+   "address": "Rua Ana Cintra 132",
+   "hours": "Th-Mo",
+   "lat": -23.53779,
+   "lon": -46.64753
+  },
+  {
+   "id": "osm-node-13154518641",
+   "name": "8 Bits Beers & Burgers",
+   "cat": "Pub",
+   "hood": "Vila Aurora",
+   "address": "Rua Presidente Bernardes 125",
+   "hours": "",
+   "lat": -23.71906,
+   "lon": -46.41267
+  },
+  {
+   "id": "osm-way-403752962",
+   "name": "Aquarius Rock Bar",
+   "cat": "Pub",
+   "hood": "Jardim Helian",
+   "address": "Rua Iososuke Okave 40",
+   "hours": "",
+   "lat": -23.57264,
+   "lon": -46.4471
+  },
+  {
+   "id": "osm-node-4569410385",
+   "name": "Bar Brahma Aeroclube",
+   "cat": "Pub",
+   "hood": "Santana",
+   "address": "Avenida Olavo Fontoura 650",
+   "hours": "",
+   "lat": -23.51346,
+   "lon": -46.63442
+  },
+  {
+   "id": "osm-node-12840806701",
+   "name": "Bar Kintaro",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Thomáz Gonzaga 57",
+   "hours": "Th-Fr 15:00-22:00; Sa 12:00-19:00",
+   "lat": -23.55768,
+   "lon": -46.63585
+  },
+  {
+   "id": "osm-node-11221566726",
+   "name": "Boteco's Bar",
+   "cat": "Pub",
+   "hood": "Limão",
+   "address": "Avenida Inajar de Souza 200",
+   "hours": "",
+   "lat": -23.50307,
+   "lon": -46.68748
+  },
+  {
+   "id": "osm-way-304375141",
+   "name": "Boteco São Bento Itaim",
+   "cat": "Pub",
+   "hood": "Itaim Bibi",
+   "address": "Rua Leopoldo Couto de Magalhães Júnior 480",
+   "hours": "",
+   "lat": -23.58716,
+   "lon": -46.67721
+  },
+  {
+   "id": "osm-node-5279560021",
+   "name": "Ikedaya Japanese bar",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Alfredo Pujol 1796",
+   "hours": "Tu-Sa 18:30-00:00",
+   "lat": -23.50316,
+   "lon": -46.64268
+  },
+  {
+   "id": "osm-node-12750901901",
+   "name": "Lovenox",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Conde de Sarzedas 136",
+   "hours": "Fr-Sa 22:00-05:00; Th 21:00-01:00",
+   "lat": -23.55394,
+   "lon": -46.63184
+  },
+  {
+   "id": "osm-way-1171316458",
+   "name": "Ludus Luderia",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Treze de Maio 972",
+   "hours": "Mo,Tu 12:00-15:00; We-Fr 12:00-15:00,18:00-24:00; Sa 00:00-03:00,12:00-15:00,18:00-24:00; Su 00:00-03:00,11:00-23:00",
+   "lat": -23.56183,
+   "lon": -46.6462
+  },
+  {
+   "id": "osm-way-1180734344",
+   "name": "Pirajá",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Avenida Brigadeiro Faria Lima 64",
+   "hours": "Su 12:00-19:00; Mo-We 12:00-01:00; Th-Sa 12:00-02:00",
+   "lat": -23.55998,
+   "lon": -46.69643
+  },
+  {
+   "id": "osm-node-10598908336",
+   "name": "Cervejaria Dogma Itaim",
+   "cat": "Pub",
+   "hood": "Itaim Bibi",
+   "address": "Rua Urussuí",
+   "hours": "",
+   "lat": -23.58657,
+   "lon": -46.67592
+  },
+  {
+   "id": "osm-node-10891501567",
+   "name": "Cervejaria Dogma Tambore",
+   "cat": "Pub",
+   "hood": "Tamboré",
+   "address": "Avenida Piracema 69",
+   "hours": "",
+   "lat": -23.50274,
+   "lon": -46.83469
+  },
+  {
+   "id": "osm-node-13154522438",
+   "name": "Manacá Queijaria",
+   "cat": "Pub",
+   "hood": "Vila Suissa",
+   "address": "Rua José Mortari 63",
+   "hours": "We-Su 18:00-23:00",
+   "lat": -23.71138,
+   "lon": -46.41924
+  },
+  {
+   "id": "osm-node-10985370005",
+   "name": "A Dama e os Vagabundos",
+   "cat": "Pub",
+   "hood": "Barra Funda",
+   "address": "Rua Sousa Lima 43",
+   "hours": "We-Su",
+   "lat": -23.52867,
+   "lon": -46.65314
+  },
+  {
+   "id": "osm-node-12899723067",
+   "name": "Armazém 77",
+   "cat": "Pub",
+   "hood": "Penha",
+   "address": "Rua Betari 525",
+   "hours": "Th-Fr 18:00-00:00; Sa 16:00-00:00; Su 16:00-22:00",
+   "lat": -23.52898,
+   "lon": -46.54515
+  },
+  {
+   "id": "osm-node-12849045100",
+   "name": "Bar do Agapito",
+   "cat": "Pub",
+   "hood": "Jaguaré",
+   "address": "Rua Carcará",
+   "hours": "08:00-18:00",
+   "lat": -23.54569,
+   "lon": -46.74361
+  },
+  {
+   "id": "osm-way-1313101990",
+   "name": "Bar do Corinthians",
+   "cat": "Pub",
+   "hood": "Jaguaré",
+   "address": "Viela do macaco 251",
+   "hours": "Mo-Fr 08:00-17:00",
+   "lat": -23.5468,
+   "lon": -46.74469
+  },
+  {
+   "id": "osm-node-11617126629",
+   "name": "Bar do Frango - Espaço Cultural",
+   "cat": "Pub",
+   "hood": "Parque São Lucas",
+   "address": "Avenida São Lucas 479",
+   "hours": "We-Su 19:00-01:00",
+   "lat": -23.59647,
+   "lon": -46.5489
+  },
+  {
+   "id": "osm-node-12849003200",
+   "name": "Bar do Palmeiras",
+   "cat": "Pub",
+   "hood": "Jaguaré",
+   "address": "Rua Assum Preto",
+   "hours": "Mo-Fr 08:00-17:00",
+   "lat": -23.54654,
+   "lon": -46.74332
+  },
+  {
+   "id": "osm-way-1313100719",
+   "name": "Bar do Rosquinha",
+   "cat": "Pub",
+   "hood": "Jaguaré",
+   "address": "Viela do macaco 215",
+   "hours": "Mo-Fr 08:00-17:00",
+   "lat": -23.54676,
+   "lon": -46.74464
+  },
+  {
+   "id": "osm-node-12849020007",
+   "name": "Bar do Tio",
+   "cat": "Pub",
+   "hood": "Jaguaré",
+   "address": "Rua Assum Preto 83",
+   "hours": "Mo-Fr 08:00-17:00",
+   "lat": -23.54673,
+   "lon": -46.74376
+  },
+  {
+   "id": "osm-node-12849057104",
+   "name": "Bar do tuta",
+   "cat": "Pub",
+   "hood": "Jaguaré",
+   "address": "Escadão Viela do macaco",
+   "hours": "Mo-Fr 08:00-17:00",
+   "lat": -23.54674,
+   "lon": -46.74449
+  },
+  {
+   "id": "osm-way-619631710",
+   "name": "bar do zé neto",
+   "cat": "Pub",
+   "hood": "jardim coimbra",
+   "address": "Rua Adolfo Saldias",
+   "hours": "Mo-Su 10:00-22:00",
+   "lat": -23.68194,
+   "lon": -46.7608
+  },
+  {
+   "id": "osm-way-1313100720",
+   "name": "Bar suvaco da cobra",
+   "cat": "Pub",
+   "hood": "Jaguaré",
+   "address": "Viela do macaco 251",
+   "hours": "Mo-Fr 08:00-17:00",
+   "lat": -23.54678,
+   "lon": -46.74466
+  },
+  {
+   "id": "osm-node-2810320823",
+   "name": "Bebidaria do Neno",
+   "cat": "Pub",
+   "hood": "Jardim Embaré",
+   "address": "Rua Benedito Conrado Filho 82",
+   "hours": "We 11:00-15:00, 18:00-22:00; Th-Sa 18:00-22:00; Su,PH 11:00-18:00",
+   "lat": -23.70262,
+   "lon": -46.57567
+  },
+  {
+   "id": "osm-node-4446769453",
+   "name": "Big John Bar",
+   "cat": "Pub",
+   "hood": "Centro",
+   "address": "Rua Silva Jardim 399",
+   "hours": "Th, Fr 17:00-23:00; Sa 17:00-24:00",
+   "lat": -23.71364,
+   "lon": -46.54529
+  },
+  {
+   "id": "osm-node-6641016529",
+   "name": "Cervejaria Patriaca",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Mourato Coelho 1059",
+   "hours": "",
+   "lat": -23.55868,
+   "lon": -46.6911
+  },
+  {
+   "id": "osm-way-1071289945",
+   "name": "Churrasquinho Grego",
+   "cat": "Pub",
+   "hood": "Santa Ifigênia",
+   "address": "Rua Santa Ifigênia 40",
+   "hours": "Mo-Fr 08:00-17:30; Sa 08:00-13:00",
+   "lat": -23.5411,
+   "lon": -46.63715
+  },
+  {
+   "id": "osm-way-772847909",
+   "name": "Esquina dos Magalhães",
+   "cat": "Pub",
+   "hood": "Jardim Dourado",
+   "address": "Rua Sônia, Rua Madame Curie 571",
+   "hours": "09:30-22:00",
+   "lat": -23.4553,
+   "lon": -46.54298
+  },
+  {
+   "id": "osm-node-13711435558",
+   "name": "Loira Show Bar",
+   "cat": "Pub",
+   "hood": "Conj. Hab. Instituto Adventista",
+   "address": "Travessa Cânhamo da Índia 149",
+   "hours": "24/7",
+   "lat": -23.66229,
+   "lon": -46.77842
+  },
+  {
+   "id": "osm-way-681437369",
+   "name": "Loucos por Churrasco",
+   "cat": "Pub",
+   "hood": "São João Climaco",
+   "address": "Rua Henrique Altes 10",
+   "hours": "12:00-24:00",
+   "lat": -23.62868,
+   "lon": -46.59518
+  },
+  {
+   "id": "osm-way-714041927",
+   "name": "Rota Beer",
+   "cat": "Pub",
+   "hood": "Vila Guilherme",
+   "address": "Avenida Joaquina Ramalho 1079",
+   "hours": "18:30-24:00",
+   "lat": -23.50692,
+   "lon": -46.60556
+  },
+  {
+   "id": "osm-node-13869864806",
+   "name": "Taverna e Kaffee",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Thomáz Gonzaga 28",
+   "hours": "",
+   "lat": -23.55783,
+   "lon": -46.63611
+  },
+  {
+   "id": "osm-node-5595301022",
+   "name": "Tchê Café",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Avenida Washington Luís 5628",
+   "hours": "",
+   "lat": -23.63088,
+   "lon": -46.66867
+  },
+  {
+   "id": "osm-node-11960949169",
+   "name": "Veiacos Bar e Petiscaria",
+   "cat": "Pub",
+   "hood": "Mandaqui",
+   "address": "Rua Pestana 11",
+   "hours": "11:00-23:00",
+   "lat": -23.48249,
+   "lon": -46.63542
+  },
+  {
+   "id": "osm-node-4523970793",
+   "name": "Bar Amigos do Zé",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Praça Franklin Roosevelt 92",
+   "hours": "Mo-Su 00:00-04:00,18:00-24:00",
+   "lat": -23.54915,
+   "lon": -46.64638
+  },
+  {
+   "id": "osm-node-6463717507",
+   "name": "Bar Brejinho",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Alameda Tietê 545",
+   "hours": "Mo-Sa 06:00-23:00",
+   "lat": -23.56024,
+   "lon": -46.6679
+  },
+  {
+   "id": "osm-way-1108020195",
+   "name": "Bar da Praça Ceará",
+   "cat": "Pub",
+   "hood": "Centro",
+   "address": "Praça dos Expedicionários",
+   "hours": "",
+   "lat": -23.68497,
+   "lon": -46.55555
+  },
+  {
+   "id": "osm-node-5257755187",
+   "name": "Botiquim Bora Tomar Uma",
+   "cat": "Pub",
+   "hood": "Jardim São João",
+   "address": "Rua Nelson de Lima Piauhy Dourado 16",
+   "hours": "",
+   "lat": -23.43381,
+   "lon": -46.58401
+  },
+  {
+   "id": "osm-node-1722488734",
+   "name": "Choperia Opção",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Carlos Comenale 97",
+   "hours": "",
+   "lat": -23.5615,
+   "lon": -46.6551
+  },
+  {
+   "id": "osm-node-4698040894",
+   "name": "O Beco da USP",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Avenida Valdemar Ferreira 55",
+   "hours": "",
+   "lat": -23.5719,
+   "lon": -46.70514
+  },
+  {
+   "id": "osm-node-2675012616",
+   "name": "O Catarina",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Ministro Ferreira Alves 132",
+   "hours": "Tu-Sa 12:00-00:00; Su 12:00-20:00",
+   "lat": -23.53193,
+   "lon": -46.68191
+  },
+  {
+   "id": "osm-node-9923104917",
+   "name": "Olivio",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Delfina 196",
+   "hours": "",
+   "lat": -23.55356,
+   "lon": -46.6943
+  },
+  {
+   "id": "osm-node-6463706719",
+   "name": "Periquita & Gin Club",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Vittorio Fasano 35",
+   "hours": "Tu-Sa 17:00-03:00",
+   "lat": -23.56489,
+   "lon": -46.66947
+  },
+  {
+   "id": "osm-node-13606984001",
+   "name": "Relica's - Rock & Bar",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Manoel de Lima",
+   "hours": "We-Sa 00:00-24:00",
+   "lat": -23.73604,
+   "lon": -46.70269
+  },
+  {
+   "id": "osm-node-5974713290",
+   "name": "Void General Store",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Martim Carrasco 56",
+   "hours": "Mo-Su 10:00-01:00",
+   "lat": -23.56655,
+   "lon": -46.69484
+  },
+  {
+   "id": "osm-way-1436544218",
+   "name": "Aqui Agora  Restaurante e Boteco",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Avenida Ede 140",
+   "hours": "Mo-Su 10:00-22:00",
+   "lat": -23.49764,
+   "lon": -46.59434
+  },
+  {
+   "id": "osm-way-714631180",
+   "name": "Balako Bako",
+   "cat": "Pub",
+   "hood": "Vila Medeiros",
+   "address": "Rua Padre Sabóia de Medeiros 781",
+   "hours": "",
+   "lat": -23.49589,
+   "lon": -46.58478
+  },
+  {
+   "id": "osm-node-5614023121",
+   "name": "Bar da Bia",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Roca Salles",
+   "hours": "Mo-Su 07:00-20:30",
+   "lat": -23.4775,
+   "lon": -46.39117
+  },
+  {
+   "id": "osm-node-12849159504",
+   "name": "Bar da loira",
+   "cat": "Pub",
+   "hood": "Jaguaré",
+   "address": "Rua Lealdade",
+   "hours": "",
+   "lat": -23.54105,
+   "lon": -46.7423
+  },
+  {
+   "id": "osm-node-7372266996",
+   "name": "Bar da Onze",
+   "cat": "Pub",
+   "hood": "Vila Clementino",
+   "address": "Avenida 11 de Junho",
+   "hours": "",
+   "lat": -23.60132,
+   "lon": -46.65082
+  },
+  {
+   "id": "osm-way-1490751259",
+   "name": "bar do adão",
+   "cat": "Pub",
+   "hood": "jardim ipe",
+   "address": "Rua José Máximo Pinheiro de Lima",
+   "hours": "",
+   "lat": -23.6541,
+   "lon": -46.76918
+  },
+  {
+   "id": "osm-node-12214125110",
+   "name": "Bar do Alemão",
+   "cat": "Pub",
+   "hood": "Brás",
+   "address": "Rua Prudente de Morais 43",
+   "hours": "",
+   "lat": -23.54799,
+   "lon": -46.61875
+  },
+  {
+   "id": "osm-way-880433290",
+   "name": "Bar do Alemão",
+   "cat": "Pub",
+   "hood": "Freguesia do Ó",
+   "address": "Largo da Matriz de Nossa Senhora do Ó 134",
+   "hours": "",
+   "lat": -23.50119,
+   "lon": -46.69887
+  },
+  {
+   "id": "osm-node-3534087464",
+   "name": "Bar do Aurelio",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Avenida Bom Jardim 161",
+   "hours": "Mo-Sa 07:00-20:00",
+   "lat": -23.52577,
+   "lon": -46.61335
+  },
+  {
+   "id": "osm-way-1313081429",
+   "name": "Bar do Bacana",
+   "cat": "Pub",
+   "hood": "Jaguaré",
+   "address": "Rua 4 de Dezembro",
+   "hours": "",
+   "lat": -23.54399,
+   "lon": -46.74226
+  },
+  {
+   "id": "osm-node-3440110516",
+   "name": "Bar do Beto",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Padre Vieira 99",
+   "hours": "Mo-Sa 08:00-20:00",
+   "lat": -23.52666,
+   "lon": -46.61885
+  },
+  {
+   "id": "osm-way-1127534142",
+   "name": "Bar do Bolão",
+   "cat": "Pub",
+   "hood": "Jardim Japão",
+   "address": "Avenida Conceição 4336A",
+   "hours": "",
+   "lat": -23.49664,
+   "lon": -46.57598
+  },
+  {
+   "id": "osm-way-1584527222",
+   "name": "Bar do Bozo",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Ataliba Viêira",
+   "hours": "24/7",
+   "lat": -23.49138,
+   "lon": -46.58203
+  },
+  {
+   "id": "osm-node-11439013040",
+   "name": "Bar do Brenno",
+   "cat": "Pub",
+   "hood": "Brooklin Novo",
+   "address": "Rua Alcides Lourenço da Rocha 26",
+   "hours": "",
+   "lat": -23.60361,
+   "lon": -46.69281
+  },
+  {
+   "id": "osm-node-12849126496",
+   "name": "Bar do Cdão",
+   "cat": "Pub",
+   "hood": "Jaguaré",
+   "address": "Rua Lealdade",
+   "hours": "",
+   "lat": -23.54349,
+   "lon": -46.74311
+  },
+  {
+   "id": "osm-node-8325341376",
+   "name": "Bar do Ceará",
+   "cat": "Pub",
+   "hood": "Jardim do Papai",
+   "address": "Rua Soldado Paulo Tansini 23",
+   "hours": "",
+   "lat": -23.44454,
+   "lon": -46.5588
+  },
+  {
+   "id": "osm-way-1313135381",
+   "name": "Bar do Fabio",
+   "cat": "Pub",
+   "hood": "Jaguaré",
+   "address": "Rua Assum Preto 170",
+   "hours": "",
+   "lat": -23.54547,
+   "lon": -46.74251
+  },
+  {
+   "id": "osm-node-3533931633",
+   "name": "Bar do Flamengo",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Francisco de Medeiros Jordão 217",
+   "hours": "Mo-Sa 08:30-19:00; Su 08:00-13:00",
+   "lat": -23.49492,
+   "lon": -46.58763
+  },
+  {
+   "id": "osm-node-5492271582",
+   "name": "Bar do França",
+   "cat": "Pub",
+   "hood": "Jardim das Olivas",
+   "address": "Rua Três",
+   "hours": "",
+   "lat": -23.46556,
+   "lon": -46.39171
+  },
+  {
+   "id": "osm-node-9149133417",
+   "name": "Bar do Ju",
+   "cat": "Pub",
+   "hood": "Vila Guaca",
+   "address": "Rua Helena do Sacramento",
+   "hours": "",
+   "lat": -23.48223,
+   "lon": -46.63373
+  },
+  {
+   "id": "osm-node-11420177509",
+   "name": "Bar do Laércio",
+   "cat": "Pub",
+   "hood": "Vila California",
+   "address": "Rua Mata Machado 31",
+   "hours": "",
+   "lat": -23.60504,
+   "lon": -46.55866
+  },
+  {
+   "id": "osm-node-4139623790",
+   "name": "Bar do Léo",
+   "cat": "Pub",
+   "hood": "Vila Lageado",
+   "address": "Avenida Corifeu de Azevedo Marques 2911",
+   "hours": "",
+   "lat": -23.57073,
+   "lon": -46.74052
+  },
+  {
+   "id": "osm-way-423735625",
+   "name": "Bar do Lucas",
+   "cat": "Pub",
+   "hood": "Bela Vista",
+   "address": "Rua Conselheiro Carrão",
+   "hours": "",
+   "lat": -23.55761,
+   "lon": -46.6462
+  },
+  {
+   "id": "osm-node-3430570509",
+   "name": "Bar do Lusa",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Avenida Bom Jardim 233",
+   "hours": "Mo-Sa 08:00-21:00",
+   "lat": -23.52552,
+   "lon": -46.61401
+  },
+  {
+   "id": "osm-node-5414542707",
+   "name": "Bar do Mineiro",
+   "cat": "Pub",
+   "hood": "Setor G",
+   "address": "Rua Moisés de Corena",
+   "hours": "",
+   "lat": -23.58779,
+   "lon": -46.39948
+  },
+  {
+   "id": "osm-node-12849020006",
+   "name": "Bar do Negão",
+   "cat": "Pub",
+   "hood": "Jaguaré",
+   "address": "Rua Assum Preto",
+   "hours": "",
+   "lat": -23.54658,
+   "lon": -46.74353
+  },
+  {
+   "id": "osm-node-14121039643",
+   "name": "Bar do Negão",
+   "cat": "Pub",
+   "hood": "Jardim São José",
+   "address": "Rua Águas de São Pedro",
+   "hours": "",
+   "lat": -23.67521,
+   "lon": -46.80448
+  },
+  {
+   "id": "osm-node-13353896874",
+   "name": "Bar do Negão (Ratacanta)",
+   "cat": "Pub",
+   "hood": "São João Climaco",
+   "address": "Rua Caripurá",
+   "hours": "",
+   "lat": -23.62126,
+   "lon": -46.59362
+  },
+  {
+   "id": "osm-way-548572853",
+   "name": "Bar do Nenê",
+   "cat": "Pub",
+   "hood": "Jardim Novo Osasco",
+   "address": "Rua Francisco Tomazini 240",
+   "hours": "",
+   "lat": -23.56659,
+   "lon": -46.79635
+  },
+  {
+   "id": "osm-node-3522525232",
+   "name": "Bar do Pedrão",
+   "cat": "Pub",
+   "hood": "Luz",
+   "address": "Rua João Teodoro 260",
+   "hours": "",
+   "lat": -23.5332,
+   "lon": -46.63
+  },
+  {
+   "id": "osm-node-11299707495",
+   "name": "Bar do Potiguá",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Ana Clara",
+   "hours": "Mo-Su 10:00-22:00",
+   "lat": -23.61184,
+   "lon": -46.52842
+  },
+  {
+   "id": "osm-node-13740710805",
+   "name": "Bar do Zé Lagoa",
+   "cat": "Pub",
+   "hood": "São João",
+   "address": "Avenida Coqueiral 1287",
+   "hours": "",
+   "lat": -23.41967,
+   "lon": -46.46761
+  },
+  {
+   "id": "osm-node-4478992564",
+   "name": "Bar dos Caras",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Major Dantas Cortez 152",
+   "hours": "07:00-21:00",
+   "lat": -23.48156,
+   "lon": -46.59958
+  },
+  {
+   "id": "osm-node-4846369733",
+   "name": "Bar e Lanches Castelinho",
+   "cat": "Pub",
+   "hood": "Assunção",
+   "address": "Avenida Humberto de Alencar Castelo Branco",
+   "hours": "",
+   "lat": -23.72372,
+   "lon": -46.58001
+  },
+  {
+   "id": "osm-node-11438996377",
+   "name": "Bar e Lanches Ibipetum",
+   "cat": "Pub",
+   "hood": "Vila Maria",
+   "address": "Rua Professora Maria José Barone Fernandes 496",
+   "hours": "",
+   "lat": -23.51817,
+   "lon": -46.59113
+  },
+  {
+   "id": "osm-node-11617191303",
+   "name": "Bar e Lanches Tostão (Bar do Tustão Cebola)",
+   "cat": "Pub",
+   "hood": "Mooca",
+   "address": "Rua Javari 235",
+   "hours": "",
+   "lat": -23.55403,
+   "lon": -46.60368
+  },
+  {
+   "id": "osm-way-1131288327",
+   "name": "Bar Jinjeh",
+   "cat": "Pub",
+   "hood": "Vila Maria",
+   "address": "Avenida Guilherme Cotching 1015",
+   "hours": "",
+   "lat": -23.51998,
+   "lon": -46.59122
+  },
+  {
+   "id": "osm-node-11812200394",
+   "name": "Boteco Anchieta",
+   "cat": "Pub",
+   "hood": "Centro",
+   "address": "Avenida Mauricio Caetano de Castro",
+   "hours": "",
+   "lat": -23.69874,
+   "lon": -46.55236
+  },
+  {
+   "id": "osm-way-1316170895",
+   "name": "Boteco do Alemão",
+   "cat": "Pub",
+   "hood": "Jaguaré",
+   "address": "Rua Três Arapongas",
+   "hours": "",
+   "lat": -23.5462,
+   "lon": -46.742
+  },
+  {
+   "id": "osm-node-4593774728",
+   "name": "Boteco do Carlão",
+   "cat": "Pub",
+   "hood": "Pari",
+   "address": "Rua Cachoeira 1600",
+   "hours": "",
+   "lat": -23.52855,
+   "lon": -46.61228
+  },
+  {
+   "id": "osm-relation-9934465",
+   "name": "Boteco do Vinni",
+   "cat": "Pub",
+   "hood": "Vila Paulo Silas",
+   "address": "Avenida do Oratório 2644",
+   "hours": "",
+   "lat": -23.59362,
+   "lon": -46.54471
+  },
+  {
+   "id": "osm-node-14435002785",
+   "name": "Boteco Rainha",
+   "cat": "Pub",
+   "hood": "Itaim Bibi",
+   "address": "Rua Pedroso Alvarenga 1181",
+   "hours": "",
+   "lat": -23.58286,
+   "lon": -46.6817
+  },
+  {
+   "id": "osm-node-13094987611",
+   "name": "Boteco Senador Resto X Bar",
+   "cat": "Pub",
+   "hood": "Vila Mariana",
+   "address": "Rua Domingos de Morais 131",
+   "hours": "",
+   "lat": -23.57838,
+   "lon": -46.64093
+  },
+  {
+   "id": "osm-node-10957439380",
+   "name": "Botequim Cacique",
+   "cat": "Pub",
+   "hood": "Cerâmica",
+   "address": "Avenida Fernando Simonsen 503",
+   "hours": "",
+   "lat": -23.63142,
+   "lon": -46.57203
+  },
+  {
+   "id": "osm-node-11076775398",
+   "name": "Botequim Carioca",
+   "cat": "Pub",
+   "hood": "Vila Assunção",
+   "address": "Rua Santo André 524",
+   "hours": "",
+   "lat": -23.66569,
+   "lon": -46.52536
+  },
+  {
+   "id": "osm-way-1180567324",
+   "name": "Buteco Resenha",
+   "cat": "Pub",
+   "hood": "Torres Tibagy",
+   "address": "Avenida Torres Tibagy 838",
+   "hours": "",
+   "lat": -23.45932,
+   "lon": -46.5481
+  },
+  {
+   "id": "osm-way-1077469633",
+   "name": "Caiubier",
+   "cat": "Pub",
+   "hood": "Perdizes",
+   "address": "Rua Campevas 318",
+   "hours": "",
+   "lat": -23.53734,
+   "lon": -46.6762
+  },
+  {
+   "id": "osm-node-3612949725",
+   "name": "Cantinho do pão",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Canápolis 480",
+   "hours": "Mo-Sa 07:00-20:00; Su 07:00-13:00",
+   "lat": -23.49166,
+   "lon": -46.57811
+  },
+  {
+   "id": "osm-way-714642116",
+   "name": "Casa do Norte Barone",
+   "cat": "Pub",
+   "hood": "Vila Maria",
+   "address": "Rua Professora Maria José Barone Fernandes 522",
+   "hours": "",
+   "lat": -23.51834,
+   "lon": -46.59097
+  },
+  {
+   "id": "osm-node-3708420186",
+   "name": "Casa do Norte Chic Chic",
+   "cat": "Pub",
+   "hood": "Vila Maria",
+   "address": "Avenida Guilherme Cotching 704",
+   "hours": "",
+   "lat": -23.52247,
+   "lon": -46.59271
+  },
+  {
+   "id": "osm-node-4509026590",
+   "name": "Casa Via",
+   "cat": "Pub",
+   "hood": "Centro",
+   "address": "Rua Tiradentes",
+   "hours": "",
+   "lat": -23.71422,
+   "lon": -46.54343
+  },
+  {
+   "id": "osm-way-1364065557",
+   "name": "Cervejaria Central",
+   "cat": "Pub",
+   "hood": "Santa Cecilia",
+   "address": "Rua Jesuíno Pascoal 101",
+   "hours": "",
+   "lat": -23.54103,
+   "lon": -46.64965
+  },
+  {
+   "id": "osm-node-4327544092",
+   "name": "China's Bar",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Goitacazes",
+   "hours": "Mo-Su 10:00-23:00",
+   "lat": -23.61405,
+   "lon": -46.57014
+  },
+  {
+   "id": "osm-node-3797436641",
+   "name": "Crystal da Saúde",
+   "cat": "Pub",
+   "hood": "Parque Imperial",
+   "address": "Avenida Miguel Estefno 544",
+   "hours": "",
+   "lat": -23.62128,
+   "lon": -46.63449
+  },
+  {
+   "id": "osm-way-1217659232",
+   "name": "Dazio Bar e Bilhar",
+   "cat": "Pub",
+   "hood": "Bom Retiro",
+   "address": "Avenida Tiradentes 1330",
+   "hours": "",
+   "lat": -23.52423,
+   "lon": -46.62956
+  },
+  {
+   "id": "osm-node-13315404701",
+   "name": "Elevado Bar",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Jesuíno Pascoal 16",
+   "hours": "",
+   "lat": -23.54025,
+   "lon": -46.64965
+  },
+  {
+   "id": "osm-way-1046873278",
+   "name": "Espeto da Esquina",
+   "cat": "Pub",
+   "hood": "Vila Carrão",
+   "address": "Rua Antônio de Barros 2025",
+   "hours": "",
+   "lat": -23.54784,
+   "lon": -46.55508
+  },
+  {
+   "id": "osm-node-6195266828",
+   "name": "Favela da Vila",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Mourato Coelho 1272",
+   "hours": "Th-Sa 17:00-04:00; Su 15:00-23:00",
+   "lat": -23.5569,
+   "lon": -46.69213
+  },
+  {
+   "id": "osm-node-4985185141",
+   "name": "Formosa Hi-Fi",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "",
+   "hours": "",
+   "lat": -23.54614,
+   "lon": -46.6388
+  },
+  {
+   "id": "osm-way-879444719",
+   "name": "Frangó",
+   "cat": "Pub",
+   "hood": "Freguesia do Ó",
+   "address": "Largo da Matriz de Nossa Senhora do Ó 168",
+   "hours": "",
+   "lat": -23.50124,
+   "lon": -46.69917
+  },
+  {
+   "id": "osm-way-880433294",
+   "name": "Freguês",
+   "cat": "Pub",
+   "hood": "Freguesia do Ó",
+   "address": "Largo da Matriz de Nossa Senhora do Ó 145",
+   "hours": "",
+   "lat": -23.50217,
+   "lon": -46.69894
+  },
+  {
+   "id": "osm-node-4327544093",
+   "name": "Good Fellas",
+   "cat": "Pub",
+   "hood": "São Paulo",
+   "address": "Rua Goitacazes",
+   "hours": "Tu-Su 18:00-04:00",
+   "lat": -23.61454,
+   "lon": -46.57023
+  },
+  {
+   "id": "osm-way-1300118284",
+   "name": "he Bull Pub Granja Viana",
+   "cat": "Pub",
+   "hood": "Granja Viana",
+   "address": "Rua José Felix de Oliveira 852",
+   "hours": "",
+   "lat": -23.58644,
+   "lon": -46.83904
+  },
+  {
+   "id": "osm-way-1104087237",
+   "name": "Hop & Malt",
+   "cat": "Pub",
+   "hood": "Moema",
+   "address": "Avenida Iraí 807",
+   "hours": "",
+   "lat": -23.61267,
+   "lon": -46.6604
+  },
+  {
+   "id": "osm-way-521404010",
+   "name": "La Fraternité Beer Shop",
+   "cat": "Pub",
+   "hood": "Moema",
+   "address": "Alameda Jauaperi 1413",
+   "hours": "",
+   "lat": -23.60817,
+   "lon": -46.66993
+  }
+ ]
+}
