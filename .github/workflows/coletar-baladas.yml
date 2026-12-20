@@ -1,0 +1,28 @@
+name: Coletar baladas SP (diário, sem token)
+# Roda sozinho todo dia: busca no OpenStreetMap/Overpass (grátis, sem chave,
+# sem IA/token), gera places.json e commita se mudou.
+# Para valer, esta pasta precisa estar num repositório GitHub (padrão
+# Remote Tech Jobs: repo público só de dados). Nada foi publicado ainda.
+on:
+  schedule:
+    - cron: "30 12 * * *" # 09:30 America/Sao_Paulo
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Coletar baladas/bares/pubs/shows de SP (OpenStreetMap)
+        run: python3 dados/coletar.py
+      - name: Commitar places.json se mudou
+        run: |
+          git config user.name "coleta-baladas"
+          git config user.email "coleta@users.noreply.github.com"
+          git add places.json
+          git diff --cached --quiet || git commit -m "coleta diaria baladas SP $(date -u +%F)"
+          git push
