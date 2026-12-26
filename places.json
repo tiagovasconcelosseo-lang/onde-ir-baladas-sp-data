@@ -1,7 +1,7 @@
 {
  "app": "Onde Ir: Baladas SP",
  "city": "São Paulo",
- "generated_at": "2026-12-25T18:53:08+00:00",
+ "generated_at": "2026-12-26T17:46:21+00:00",
  "source": "OpenStreetMap via Overpass (https://overpass-api.de/api/interpreter)",
  "attribution": "© OpenStreetMap contributors (ODbL) — openstreetmap.org/copyright",
  "note": "Lugares da fonte, sem nota inventada. Open bar/festa do dia so entra se a fonte confirmar.",
@@ -1585,7 +1585,7 @@
    "address": "Rua Cachoeira 1726",
    "hours": "",
    "lat": -23.52783,
-   "lon": -46.6132
+   "lon": -46.61321
   },
   {
    "id": "osm-node-4213244538",
