@@ -1,7 +1,7 @@
 {
  "app": "Onde Ir: Baladas SP",
  "city": "São Paulo",
- "generated_at": "2026-12-28T22:48:19+00:00",
+ "generated_at": "2026-12-29T20:14:36+00:00",
  "source": "OpenStreetMap via Overpass (https://overpass-api.de/api/interpreter)",
  "attribution": "© OpenStreetMap contributors (ODbL) — openstreetmap.org/copyright",
  "note": "Lugares da fonte, sem nota inventada. Open bar/festa do dia so entra se a fonte confirmar.",
@@ -3578,6 +3578,16 @@
    "lon": -46.69643
   },
   {
+   "id": "osm-way-1598332486",
+   "name": "Boteco Varanda da Nazaré",
+   "cat": "Pub",
+   "hood": "Ipiranga",
+   "address": "Avenida Nazaré 1500",
+   "hours": "Mo 05:00-18:00; Tu-Sa 06:00-24:00; Su 05; 30-22:00; PH off",
+   "lat": -23.59716,
+   "lon": -46.61018
+  },
+  {
    "id": "osm-node-10598908336",
    "name": "Cervejaria Dogma Itaim",
    "cat": "Pub",
@@ -4636,16 +4646,6 @@
    "hours": "",
    "lat": -23.49983,
    "lon": -46.59146
-  },
-  {
-   "id": "osm-node-3337916820",
-   "name": "Bar da Madalena",
-   "cat": "Pub",
-   "hood": "São Paulo",
-   "address": "Avenida João Barreto de Menezes 315",
-   "hours": "",
-   "lat": -23.64691,
-   "lon": -46.65864
   }
  ]
 }
